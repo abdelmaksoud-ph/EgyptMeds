@@ -82798,7 +82798,7 @@
   "KIDDY CAL CHILDREN GUMMY (CA+D3) 30 PIECES": {
     "search_name": "KIDDY CAL CHILDREN GUMMY (CA+D3) 30 PIECES",
     "name": "KIDDY CAL CHILDREN GUMMY (CA+D3) 30 PIECES",
-    "price": "130L.E",
+    "price": "150L.E",
     "information": "Natural fruit flavors - Dietary supplement",
     "category": "multivitamins"
   },
@@ -177420,5 +177420,19 @@
     "price": "220L.E",
     "information": "MultiVitami tablets D3 4000 IU + Calcium",
     "category": "multivitami tablets"
+  },
+  "DROSTEO": {
+    "search_name": "DROSTEO",
+    "name": "DROSTEO",
+    "price": "280L.E",
+    "information": "Collagen type II (bovine source) Glucosamine sulphate 2KCI (Marine source) Chondroitin sulphate. (Bovine source) Vitamin D3 Vitamin E Vitamin O Zinc VitaminB12 Copper Manganese Selenium Ginger root extract Contact no : 01211893903",
+    "category": "pain management"
+  },
+  "PAVIVIT": {
+    "search_name": "PAVIVIT",
+    "name": "PAVIVIT",
+    "price": "180L.E",
+    "information": "Vitamin B1 Vitamin B2 Vitamin B3 Vitamin B6 Vitamin B12 Folic Acid Biotin Vitamin B5 Contact no : 01211893903",
+    "category": "multi vitamin"
   }
 }

@@ -47301,7 +47301,7 @@
   },
   "KIDDY CAL CHILDREN GUMMY (CA+D3) 30 PIECES": {
     "name": "KIDDY CAL CHILDREN GUMMY (CA+D3) 30 PIECES",
-    "price": "130L.E"
+    "price": "150L.E"
   },
   "KIDI MARCAL SYRUP 120 ML": {
     "name": "KIDI MARCAL SYRUP 120 ML",
@@ -101382,5 +101382,13 @@
   "VITAMIN D3 30 TABS": {
     "name": "VITAMIN D3 30 TABS",
     "price": "220L.E"
+  },
+  "DROSTEO": {
+    "name": "DROSTEO",
+    "price": "280"
+  },
+  "PAVIVIT": {
+    "name": "PAVIVIT",
+    "price": "180"
   }
 }

@@ -34461,7 +34461,7 @@
   },
   "FORTIFERRUM 14 SACHETS": {
     "name": "FORTIFERRUM 14 SACHETS",
-    "price": "285L.E"
+    "price": "310L.E"
   },
   "FORTIJOINT 30 TABLETS": {
     "name": "FORTIJOINT 30 TABLETS",
@@ -83653,11 +83653,11 @@
   },
   "SOLOVIT LOZENGES HONEY&LEMON 24 LOZENGES": {
     "name": "SOLOVIT LOZENGES HONEY&LEMON 24 LOZENGES",
-    "price": "75L.E"
+    "price": "99L.E"
   },
   "SOLOVIT MAGNESIUM 3 IN 1 248MG 30 HGC": {
     "name": "SOLOVIT MAGNESIUM 3 IN 1 248MG 30 HGC",
-    "price": "210L.E"
+    "price": "269L.E"
   },
   "SOLOVIT MEN\"S MULTI 30 TABS": {
     "name": "SOLOVIT MEN\"S MULTI 30 TABS",
@@ -83665,7 +83665,7 @@
   },
   "SOLOVIT OMEGA 3 3000MG 30 SGC": {
     "name": "SOLOVIT OMEGA 3 3000MG 30 SGC",
-    "price": "299L.E"
+    "price": "359L.E"
   },
   "SOLOVIT TQ 1000MG 30 CAPS": {
     "name": "SOLOVIT TQ 1000MG 30 CAPS",
@@ -101385,10 +101385,10 @@
   },
   "DROSTEO": {
     "name": "DROSTEO",
-    "price": "280"
+    "price": "280L.E"
   },
   "PAVIVIT": {
     "name": "PAVIVIT",
-    "price": "180"
+    "price": "180L.E"
   }
 }

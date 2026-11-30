@@ -47501,7 +47501,7 @@
   },
   "KIROMIX PRO 10 SACHETS": {
     "name": "KIROMIX PRO 10 SACHETS",
-    "price": "520L.E"
+    "price": "625L.E"
   },
   "KISQALI 200 MG 21 F.C.TABS.": {
     "name": "KISQALI 200 MG 21 F.C.TABS.",
@@ -47685,7 +47685,7 @@
   },
   "KOENSHO F.C.T. 20 TAB": {
     "name": "KOENSHO F.C.T. 20 TAB",
-    "price": "150L.E"
+    "price": "180L.E"
   },
   "KOENVY 120ML SYRUP": {
     "name": "KOENVY 120ML SYRUP",
@@ -47829,7 +47829,7 @@
   },
   "KOPPLAV MASSAGE GEL 60 GM": {
     "name": "KOPPLAV MASSAGE GEL 60 GM",
-    "price": "85L.E"
+    "price": "90L.E"
   },
   "KOREENK HAIR OIL 100 ML": {
     "name": "KOREENK HAIR OIL 100 ML",
@@ -48245,7 +48245,7 @@
   },
   "LACTOFLY ORAL DROPS 30 ML": {
     "name": "LACTOFLY ORAL DROPS 30 ML",
-    "price": "170L.E"
+    "price": "195L.E"
   },
   "LACTOGEMIKAN 30 H.G. CAPS.": {
     "name": "LACTOGEMIKAN 30 H.G. CAPS.",
@@ -69469,7 +69469,7 @@
   },
   "PHYSIOCLEAR NASAL SPRAY 30ML": {
     "name": "PHYSIOCLEAR NASAL SPRAY 30ML",
-    "price": "65L.E"
+    "price": "95L.E"
   },
   "PHYSIOGEL A.I. CREAM 50ML": {
     "name": "PHYSIOGEL A.I. CREAM 50ML",
@@ -101390,5 +101390,29 @@
   "PAVIVIT": {
     "name": "PAVIVIT",
     "price": "180L.E"
+  },
+  "AMYLOGEN 200 U.CEIP/ML 120ML SYRUP": {
+    "name": "AMYLOGEN 200 U.CEIP/ML 120ML SYRUP",
+    "price": "67"
+  },
+  "ATGICYS 30 CAPS": {
+    "name": "ATGICYS 30 CAPS",
+    "price": "279"
+  },
+  "ATGIFOLIX 30 SUBLINGUAL TABS": {
+    "name": "ATGIFOLIX 30 SUBLINGUAL TABS",
+    "price": "126"
+  },
+  "EVOBACILLUS 15ML DROPS": {
+    "name": "EVOBACILLUS 15ML DROPS",
+    "price": "149"
+  },
+  "KALIRASTOP 120ML SYRUP": {
+    "name": "KALIRASTOP 120ML SYRUP",
+    "price": "75"
+  },
+  "OMEGA D3 & K2 30 SOFT GELATIN CAPS": {
+    "name": "OMEGA D3 & K2 30 SOFT GELATIN CAPS",
+    "price": "360"
   }
 }

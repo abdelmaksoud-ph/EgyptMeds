@@ -17833,7 +17833,7 @@
   },
   "CITRA FORTE 2.4 GM GRAN. 280 GM": {
     "name": "CITRA FORTE 2.4 GM GRAN. 280 GM",
-    "price": "208L.E"
+    "price": "239L.E"
   },
   "CITRIVOL 1000 MG 30 TABS.": {
     "name": "CITRIVOL 1000 MG 30 TABS.",
@@ -57477,7 +57477,7 @@
   },
   "MONRAGLOB 30 CAPS.": {
     "name": "MONRAGLOB 30 CAPS.",
-    "price": "180L.E"
+    "price": "210L.E"
   },
   "MONTA FACE CLEANSER 250 ML": {
     "name": "MONTA FACE CLEANSER 250 ML",
@@ -57981,11 +57981,11 @@
   },
   "MOUNJELLY CALCIUM & VITAMIN D3 60 GUMMIES": {
     "name": "MOUNJELLY CALCIUM & VITAMIN D3 60 GUMMIES",
-    "price": "250L.E"
+    "price": "350L.E"
   },
   "MOUNJELLY IRON & VITAMIN C 60 GUMMIES": {
     "name": "MOUNJELLY IRON & VITAMIN C 60 GUMMIES",
-    "price": "250L.E"
+    "price": "350L.E"
   },
   "MOUNJELLY MELATONIN 60 GUMMIES": {
     "name": "MOUNJELLY MELATONIN 60 GUMMIES",
@@ -57993,7 +57993,7 @@
   },
   "MOUNJELLY MULTIVITAMINS 60 GUMMIES": {
     "name": "MOUNJELLY MULTIVITAMINS 60 GUMMIES",
-    "price": "250L.E"
+    "price": "350L.E"
   },
   "MOURINZE 30ML MOUTH SPRAY": {
     "name": "MOURINZE 30ML MOUTH SPRAY",
@@ -77173,7 +77173,7 @@
   },
   "RONDILOV 20 H.G. CAPS.": {
     "name": "RONDILOV 20 H.G. CAPS.",
-    "price": "130L.E"
+    "price": "160L.E"
   },
   "RONECARD 150MG/3ML I.V. AMP. (N/A)": {
     "name": "RONECARD 150MG/3ML I.V. AMP. (N/A)",
@@ -101229,7 +101229,7 @@
   },
   "DELOITTE FIX 15 CAPS.": {
     "name": "DELOITTE FIX 15 CAPS.",
-    "price": "210L.E"
+    "price": "180L.E"
   },
   "LIFEFOVEX 30 CAPS": {
     "name": "LIFEFOVEX 30 CAPS",
@@ -101393,26 +101393,30 @@
   },
   "AMYLOGEN 200 U.CEIP/ML 120ML SYRUP": {
     "name": "AMYLOGEN 200 U.CEIP/ML 120ML SYRUP",
-    "price": "67"
+    "price": "67L.E"
   },
   "ATGICYS 30 CAPS": {
     "name": "ATGICYS 30 CAPS",
-    "price": "279"
+    "price": ""
   },
   "ATGIFOLIX 30 SUBLINGUAL TABS": {
     "name": "ATGIFOLIX 30 SUBLINGUAL TABS",
-    "price": "126"
+    "price": "126L.E"
   },
   "EVOBACILLUS 15ML DROPS": {
     "name": "EVOBACILLUS 15ML DROPS",
-    "price": "149"
+    "price": "149L.E"
   },
   "KALIRASTOP 120ML SYRUP": {
     "name": "KALIRASTOP 120ML SYRUP",
-    "price": "75"
+    "price": "75L.E"
   },
   "OMEGA D3 & K2 30 SOFT GELATIN CAPS": {
     "name": "OMEGA D3 & K2 30 SOFT GELATIN CAPS",
-    "price": "360"
+    "price": "360L.E"
+  },
+  "MOUNJELLY OMEGA 60 GUMMIES": {
+    "name": "MOUNJELLY OMEGA 60 GUMMIES",
+    "price": "350"
   }
 }

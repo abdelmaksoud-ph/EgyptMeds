@@ -31222,7 +31222,7 @@
   "CITRA FORTE 2.4 GM GRAN. 280 GM": {
     "search_name": "CITRA FORTE 2.4 GM GRAN. 280 GM",
     "name": "CITRA FORTE 2.4 GM GRAN. 280 GM",
-    "price": "208L.E",
+    "price": "239L.E",
     "information": "* Therapeutic indications It can be used when urine alkalinization is desirable, for example in the event of: o urolithiasis, use of uricosuric agent or allopurinol o cystinuria o porphyria cutanea tarda Dosage Dissolution of uric stones and prevention of recurrences: The average daily dose is 4 measuring spoon (1 measuring spoon = 2.5 g), divided into 3 doses: o 1 measuring spoon in the morning around 7 - 8 AM. o 1 measuring spoon around 12 o clock. o 2 measuring spoons around 10 PM. Method of administration: The granules must be dissolved in a drink (water or fruit juice) before being swallowed and they should be avoided on an empty stomach. The daily amount of liquid to be absorbed is maintained at an adequate level of 2.5 to 3 liters of drinks at neutral pH, in order to guarantee good renal filtration.",
     "category": "nephrolithiasis.urinary alkalinizer"
   },
@@ -100606,7 +100606,7 @@
   "MONRAGLOB 30 CAPS.": {
     "search_name": "MONRAGLOB 30 CAPS.",
     "name": "MONRAGLOB 30 CAPS.",
-    "price": "180L.E",
+    "price": "210L.E",
     "information": "Each capsule contains:^-Ferrous fumarate ... 17 mg^-Zinc .... 12 mg^-Copper ... 1 mg^-Folic acid ... 667 mcg^-Cyanocobalamin ... 10 mcg",
     "category": "multivitamin"
   },
@@ -101488,14 +101488,14 @@
   "MOUNJELLY CALCIUM & VITAMIN D3 60 GUMMIES": {
     "search_name": "MOUNJELLY CALCIUM & VITAMIN D3 60 GUMMIES",
     "name": "MOUNJELLY CALCIUM & VITAMIN D3 60 GUMMIES",
-    "price": "250L.E",
+    "price": "350L.E",
     "information": "Calcium and vitamin D3 are essential for bone and teeth health in forms of fruity flavored delicious gummies",
     "category": "vitamins and minerals"
   },
   "MOUNJELLY IRON & VITAMIN C 60 GUMMIES": {
     "search_name": "MOUNJELLY IRON & VITAMIN C 60 GUMMIES",
     "name": "MOUNJELLY IRON & VITAMIN C 60 GUMMIES",
-    "price": "250L.E",
+    "price": "350L.E",
     "information": "It help child with the required energy activity and vitality and it also helps prevent anemia occurrence. The presence of vitamin C also enhances your child’s immunity and prevents the recurrence of various diseases also presence of vitamin C increases the absorption of the necessary iron to maximizes its benefits lead to build a strong and healthy body for your child.^ ^Mounjelly Iron is a delicious jelly sweet with a natural strawberry flavor loved by children. It is rich in vitamins and minerals necessary for your child’s body during the various stages of growth to build a healthy and strong body with full of activity vitality and energy. ^^Licensed and authorized by the Egyptian MOH (Food Safety Authority)^^Free of gelatin and synthetic materials ^^Safe as a nutritional supplement for children^^Direction of use:^^For Kids 4 years and above: Take 1 gummy Daily",
     "category": "vitamins and minerals"
   },
@@ -101509,7 +101509,7 @@
   "MOUNJELLY MULTIVITAMINS 60 GUMMIES": {
     "search_name": "MOUNJELLY MULTIVITAMINS 60 GUMMIES",
     "name": "MOUNJELLY MULTIVITAMINS 60 GUMMIES",
-    "price": "250L.E",
+    "price": "350L.E",
     "information": "Multivitamins gummies composed of 13 essential vitamins and minerals for better health in forms of fruity flavored delicious gummies",
     "category": "multivitamins"
   },
@@ -135074,7 +135074,7 @@
   "RONDILOV 20 H.G. CAPS.": {
     "search_name": "RONDILOV 20 H.G. CAPS.",
     "name": "RONDILOV 20 H.G. CAPS.",
-    "price": "130L.E",
+    "price": "160L.E",
     "information": "digestive enzymes",
     "category": ""
   },
@@ -177151,7 +177151,7 @@
   "DELOITTE FIX 15 CAPS.": {
     "search_name": "DELOITTE FIX 15 CAPS.",
     "name": "DELOITTE FIX 15 CAPS.",
-    "price": "210L.E",
+    "price": "180L.E",
     "information": "Anti-inflammatory Anti-edematous Enzymes",
     "category": "anti-inflammatory anti-edematous enzymes"
   },
@@ -177476,5 +177476,12 @@
     "price": "360L.E",
     "information": "OMEGA D3 & K2 IS high-quality omega-3 fatty acids EPA & DHA with vitamin D3 & vitamin K2 to deliver comprehensive support for heart health, bone health, brain health, eye health, immune health & healthy inflammatory response. DISTRIBUTED BY EVO NUTRITIONALS /01033103370",
     "category": "omega 3/vit.d3&k2 supplement"
+  },
+  "MOUNJELLY OMEGA 60 GUMMIES": {
+    "search_name": "MOUNJELLY OMEGA 60 GUMMIES",
+    "name": "MOUNJELLY OMEGA 60 GUMMIES",
+    "price": "350L.E",
+    "information": "Orange flavour gummies to support Brain and Heart health",
+    "category": "gummies"
   }
 }

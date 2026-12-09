@@ -137671,7 +137671,7 @@
   "SAJ RELAX MASSAGE CREAM 60GM": {
     "search_name": "SAJ RELAX MASSAGE CREAM 60GM",
     "name": "SAJ RELAX MASSAGE CREAM 60GM",
-    "price": "70L.E",
+    "price": "85L.E",
     "information": "Used For Relief Muscle Pain & Spasms.",
     "category": "massage gel"
   },
@@ -177718,7 +177718,7 @@
   "METHYLOJESTY 30 TABS": {
     "search_name": "METHYLOJESTY 30 TABS",
     "name": "METHYLOJESTY 30 TABS",
-    "price": "75L.E",
+    "price": "120L.E",
     "information": "Methylojesty – Product Description Methylojesty is a dietary supplement containing 1000 mcg of Methylcobalamin, the biologically active form of Vitamin B12, formulated as a fast-disintegrating sublingual tablet for convenient administration. Methylcobalamin plays an essential role in maintaining normal nervous system function, supporting red blood cell formation, DNA synthesis, and homocysteine metabolism. Methylojesty is designed to provide Vitamin B12 supplementation, particularly for individuals with inadequate dietary intake o r increased nutritional requirements. Its convenient sublingual dosage form offers an easy-to-use alternative to conventional oral tablets, with no water required. Dosage Form: Sublingual Tablets Active Ingredient: Methylcobalamin 1000 mcg Pack Size: 30 Sublingual Tablets Category: Vitamin B12 Nutritional Supplement",
     "category": "multivitamins"
   },
@@ -177882,5 +177882,33 @@
     "price": "27.5L.E",
     "information": "Hypertonic sodium chloride solutions contain a higher concentration of sodium and chloride than normally contained in plasma. Infusion of hypertonic sodium chloride solution shifts fluids from the intracellular space into the intravascular and interstitial spaces. Hypertonic sodium chloride solutions are used in the acute treatment of sodium deficiency (severe hyponatremia) and should be used only in critical situations to treat hyponatremia. They need to be infused at a very low rate to avoid the risk of overload and pulmonary edema. If administered in large quantities and rapidly, they may cause an extracellular volume excess and precipitate circulatory overload and dehydration. Therefore, they should be administered cautiously and usually only when the serum osmolality has decreased to critically low levels. Some patients may need diuretic therapy to assist in fluid excretion. It is also used in patients with cerebral edema.",
     "category": "saline"
+  },
+  "AMYLOFORT 3000U.CEIP 120ML SYRUP": {
+    "search_name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
+    "name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
+    "price": "49L.E",
+    "information": "Anti inflammatory Anti edematous Sore throat cases",
+    "category": "anti-inflammatory and anti-edematous"
+  },
+  "NANOCARE LIPOSOMAL C 30 SACHETS": {
+    "search_name": "NANOCARE LIPOSOMAL C 30 SACHETS",
+    "name": "NANOCARE LIPOSOMAL C 30 SACHETS",
+    "price": "225L.E",
+    "information": "Maximum Immune Defense. Zero Stomach Acidity. Get the full power of high-dose Vitamin C without the heartburn, nausea, o r stomach cramps. Powered by advanced Liposomal Technology, this triple-action formula encapsulates essential nutrients in microscopic lipid spheres that bypass harsh stomach acid, delivering maximum cellular absorption with zero digestive distress. 1000mg Liposomal Vitamin C: Supercharges your immune response, protects against oxidative stress, and boosts natural collagen production for healthy, youthful skin. 1000 IU Liposomal Vitamin D3: Modulates immune function, supports mood and energy levels, and enhances calcium absorption for strong bones. 15mg Liposomal Zinc Gluconate: Acts as your body’s first line of defense while supporting cellular repair, skin, and hair health. Delicious, Clean & Sugar-Free: Skip the acidic pills; mix this refreshing Orange-flavored powder into water for a stomach-friendly daily drink. Naturally sweetened with Stevia and",
+    "category": "multivitamin"
+  },
+  "NANOCARE LIPOSOMAL D3/K2 30 SACHETS": {
+    "search_name": "NANOCARE LIPOSOMAL D3/K2 30 SACHETS",
+    "name": "NANOCARE LIPOSOMAL D3/K2 30 SACHETS",
+    "price": "220L.E",
+    "information": "NanoCare Liposomal D3/K2 protects fat-soluble vitamins through digestion to support superior cellular absorption, all in an effortless, melt-in-your-mouth powder. Vitamin D3 (33.3 mcg): Helps your body efficiently absorb calcium to support strong, dense bones and daily vitality. Vitamin K2 as MK-7 (74 mcg): Features the highly bioactive, long-lasting MK-7 form to act as a \"traffic controller,\" helping guide calcium into the bone matrix while supporting healthy arteries and cardiovascular wellness.",
+    "category": "multivitamin"
+  },
+  "NANOCARE LIPOSOMAL IRON 30 SACHETS": {
+    "search_name": "NANOCARE LIPOSOMAL IRON 30 SACHETS",
+    "name": "NANOCARE LIPOSOMAL IRON 30 SACHETS",
+    "price": "275L.E",
+    "information": "Direct-to-mouth liposomal iron matrix that delivers maximum absorption without the constipation, nausea, o r metallic taste of traditional iron. Fortified with a complete blood-building complex (Vitamin C, B12, B6, Folic Acid, and Vitamin D) in a delicious, sugar-free Cola flavored sachet.",
+    "category": "antianemics/hematinics"
   }
 }

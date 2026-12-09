@@ -78657,7 +78657,7 @@
   },
   "SAJ RELAX MASSAGE CREAM 60GM": {
     "name": "SAJ RELAX MASSAGE CREAM 60GM",
-    "price": "70L.E"
+    "price": "85L.E"
   },
   "SAJ RELAX MASSAGE GEL 50GM": {
     "name": "SAJ RELAX MASSAGE GEL 50GM",
@@ -101553,7 +101553,7 @@
   },
   "METHYLOJESTY 30 TABS": {
     "name": "METHYLOJESTY 30 TABS",
-    "price": "75L.E"
+    "price": "120L.E"
   },
   "NAPKINOVALE 50GM DIAPER CREAM": {
     "name": "NAPKINOVALE 50GM DIAPER CREAM",
@@ -101646,5 +101646,21 @@
   "9999999999": {
     "name": "9999999999",
     "price": "7.5L.E"
+  },
+  "AMYLOFORT 3000U.CEIP 120ML SYRUP": {
+    "name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
+    "price": "49"
+  },
+  "NANOCARE LIPOSOMAL C 30 SACHETS": {
+    "name": "NANOCARE LIPOSOMAL C 30 SACHETS",
+    "price": "225"
+  },
+  "NANOCARE LIPOSOMAL D3/K2 30 SACHETS": {
+    "name": "NANOCARE LIPOSOMAL D3/K2 30 SACHETS",
+    "price": "220"
+  },
+  "NANOCARE LIPOSOMAL IRON 30 SACHETS": {
+    "name": "NANOCARE LIPOSOMAL IRON 30 SACHETS",
+    "price": "275"
   }
 }

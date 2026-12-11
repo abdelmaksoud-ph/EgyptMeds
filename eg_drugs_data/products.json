@@ -28861,7 +28861,7 @@
   },
   "EPIDEXONE PLUS EYE DROPS 5 ML": {
     "name": "EPIDEXONE PLUS EYE DROPS 5 ML",
-    "price": "20L.E"
+    "price": "37L.E"
   },
   "EPIDOPA 250MG 30 F.C. TAB.": {
     "name": "EPIDOPA 250MG 30 F.C. TAB.",
@@ -63949,7 +63949,7 @@
   },
   "OLMOSA SYRUP": {
     "name": "OLMOSA SYRUP",
-    "price": "110L.E"
+    "price": ""
   },
   "OLOGINT 10 SACHETS": {
     "name": "OLOGINT 10 SACHETS",
@@ -101649,18 +101649,26 @@
   },
   "AMYLOFORT 3000U.CEIP 120ML SYRUP": {
     "name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
-    "price": "49"
+    "price": "49L.E"
   },
   "NANOCARE LIPOSOMAL C 30 SACHETS": {
     "name": "NANOCARE LIPOSOMAL C 30 SACHETS",
-    "price": "225"
+    "price": "225L.E"
   },
   "NANOCARE LIPOSOMAL D3/K2 30 SACHETS": {
     "name": "NANOCARE LIPOSOMAL D3/K2 30 SACHETS",
-    "price": "220"
+    "price": "220L.E"
   },
   "NANOCARE LIPOSOMAL IRON 30 SACHETS": {
     "name": "NANOCARE LIPOSOMAL IRON 30 SACHETS",
-    "price": "275"
+    "price": "275L.E"
+  },
+  "CARBAPEROX 15ML OIL DROPS": {
+    "name": "CARBAPEROX 15ML OIL DROPS",
+    "price": "60"
+  },
+  "OLMOSA 120ML SYRUP": {
+    "name": "OLMOSA 120ML SYRUP",
+    "price": "125"
   }
 }

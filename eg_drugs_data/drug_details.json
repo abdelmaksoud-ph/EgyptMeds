@@ -50521,7 +50521,7 @@
   "EPIDEXONE PLUS EYE DROPS 5 ML": {
     "search_name": "EPIDEXONE PLUS EYE DROPS 5 ML",
     "name": "EPIDEXONE PLUS EYE DROPS 5 ML",
-    "price": "20L.E",
+    "price": "37L.E",
     "information": "About Moxifloxacin^A third generation synthetic fluoroquinolone Antibiotic A broad spectrum antibiotic.^Mechanism of Action of Moxifloxacin^Moxifloxacin acts by inhibiting the enzyme DNA gyrase (Topoisomerase 2) and Topoisomerase 4.DNA gyrase helps in the formation of a highly condensed three dimensional structure of the DNA by its nicking and closing activity and also by introducing negative supercoil in to the DNA double helix. Moxifloxacin inhibits DNA gyrase which results in abnormal linkage between opened DNA and gyrase and negative supercoiling is impaired. This will inhibits transcription of DNA in to RNA and subsequent protein synthesis.^^Indications for Moxifloxacin^1.Pneumonia ^2.Bronchitis ^3.Sinusitis ^4.Skin infections ^Interactions for Moxifloxacin^Antiarrhythmic agents (amiodarone bretylium disopyramide procainamide quinidine sotalol): The risk of threatening cardiac arrhythmias may be increased.",
     "category": "antibiotic with glucocorticoid"
   },
@@ -111931,10 +111931,10 @@
   },
   "OLMOSA SYRUP": {
     "search_name": "OLMOSA SYRUP",
-    "name": "OLMOSA SYRUP",
-    "price": "110L.E",
-    "information": "vitamins and trace elements that support immune system of children, enhance growth and development allowing them to enjoy a healthy and active life.",
-    "category": "immune system support"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "OLOGINT 10 SACHETS": {
     "search_name": "OLOGINT 10 SACHETS",
@@ -177910,5 +177910,19 @@
     "price": "275L.E",
     "information": "Direct-to-mouth liposomal iron matrix that delivers maximum absorption without the constipation, nausea, o r metallic taste of traditional iron. Fortified with a complete blood-building complex (Vitamin C, B12, B6, Folic Acid, and Vitamin D) in a delicious, sugar-free Cola flavored sachet.",
     "category": "antianemics/hematinics"
+  },
+  "CARBAPEROX 15ML OIL DROPS": {
+    "search_name": "CARBAPEROX 15ML OIL DROPS",
+    "name": "CARBAPEROX 15ML OIL DROPS",
+    "price": "60L.E",
+    "information": "Ear drops for earwax removal and relief of symptoms associated with mild external ear irritation, particularly in swimmers’ ear.",
+    "category": "ear wax removal"
+  },
+  "OLMOSA 120ML SYRUP": {
+    "search_name": "OLMOSA 120ML SYRUP",
+    "name": "OLMOSA 120ML SYRUP",
+    "price": "125L.E",
+    "information": "vitamins and trace elements that support immune system of children, enhance growth and development allowing them to enjoy a healthy and active life.",
+    "category": "immune system support"
   }
 }

@@ -112254,14 +112254,14 @@
   "OMEGA JO 20 CAPS": {
     "search_name": "OMEGA JO 20 CAPS",
     "name": "OMEGA JO 20 CAPS",
-    "price": "180L.E",
+    "price": "200L.E",
     "information": "Soft Gelatin Capsules",
     "category": "multivitamin"
   },
   "OMEGA JO 30 CAPS": {
     "search_name": "OMEGA JO 30 CAPS",
     "name": "OMEGA JO 30 CAPS",
-    "price": "255L.E",
+    "price": "290L.E",
     "information": ".Soft Gelatin Capsules",
     "category": "multivitamin"
   },
@@ -177924,5 +177924,26 @@
     "price": "125L.E",
     "information": "vitamins and trace elements that support immune system of children, enhance growth and development allowing them to enjoy a healthy and active life.",
     "category": "immune system support"
+  },
+  "LENIS-TRYPS 20 TABS": {
+    "search_name": "LENIS-TRYPS 20 TABS",
+    "name": "LENIS-TRYPS 20 TABS",
+    "price": "180L.E",
+    "information": "Lenis-tryps is an enteric-coated, multi-enzyme anti-inflammatory formula combining bromelain, trypsin, a-chymotrypsin and rutin to support recovery from inflammation and swelling.",
+    "category": "anti-inflammatory"
+  },
+  "MUCOLIBER 100ML SYRUP": {
+    "search_name": "MUCOLIBER 100ML SYRUP",
+    "name": "MUCOLIBER 100ML SYRUP",
+    "price": "65L.E",
+    "information": "Supports respiratory system health",
+    "category": "supports respiratory system health"
+  },
+  "VIOPEA 600MG 20 CAPS": {
+    "search_name": "VIOPEA 600MG 20 CAPS",
+    "name": "VIOPEA 600MG 20 CAPS",
+    "price": "240L.E",
+    "information": "Viopea Caps is a dietary supplement containing Palmitoylethanolamide (PEA) 600 mg combined with B-complex vitamins (Vitamin B1, Vitamin B6, and Vitamin B12), formulated to support nerve health and normal nervous system function .Palmitoylethanolamide is endocannabinoid -like lipid mediator have documented effect as anti-inflammatory analgesic and Neuroprotective .",
+    "category": "neuropathic pain"
   }
 }

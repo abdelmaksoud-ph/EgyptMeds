@@ -64133,11 +64133,11 @@
   },
   "OMEGA JO 20 CAPS": {
     "name": "OMEGA JO 20 CAPS",
-    "price": "180L.E"
+    "price": "200L.E"
   },
   "OMEGA JO 30 CAPS": {
     "name": "OMEGA JO 30 CAPS",
-    "price": "255L.E"
+    "price": "290L.E"
   },
   "OMEGA JO 60 CAPS": {
     "name": "OMEGA JO 60 CAPS",
@@ -101670,5 +101670,17 @@
   "OLMOSA 120ML SYRUP": {
     "name": "OLMOSA 120ML SYRUP",
     "price": "125L.E"
+  },
+  "LENIS-TRYPS 20 TABS": {
+    "name": "LENIS-TRYPS 20 TABS",
+    "price": "180"
+  },
+  "MUCOLIBER 100ML SYRUP": {
+    "name": "MUCOLIBER 100ML SYRUP",
+    "price": "65"
+  },
+  "VIOPEA 600MG 20 CAPS": {
+    "name": "VIOPEA 600MG 20 CAPS",
+    "price": "240"
   }
 }

@@ -221,7 +221,7 @@
   },
   "ACC LONG 600MG 5 EFFERVESCENT TAB. (N/A)": {
     "name": "ACC LONG 600MG 5 EFFERVESCENT TAB. (N/A)",
-    "price": "19.2L.E"
+    "price": ""
   },
   "ACCELAFEN 30 F.C.TABS.": {
     "name": "ACCELAFEN 30 F.C.TABS.",
@@ -19017,7 +19017,7 @@
   },
   "COLLACOGEN 30 SACHETS": {
     "name": "COLLACOGEN 30 SACHETS",
-    "price": "699L.E"
+    "price": "749L.E"
   },
   "COLLAG FLEX 30 TABS": {
     "name": "COLLAG FLEX 30 TABS",
@@ -32153,7 +32153,7 @@
   },
   "FERNILAR 0.5MG/ML SYRUP 60 ML": {
     "name": "FERNILAR 0.5MG/ML SYRUP 60 ML",
-    "price": "8.5L.E"
+    "price": "38L.E"
   },
   "FERNILAR 5 MG 20 F.C.TABS.": {
     "name": "FERNILAR 5 MG 20 F.C.TABS.",
@@ -37125,7 +37125,7 @@
   },
   "GIRLY HAIR CREAM 100 GM": {
     "name": "GIRLY HAIR CREAM 100 GM",
-    "price": "145L.E"
+    "price": "180L.E"
   },
   "GIRLY HAIR OIL 120ML": {
     "name": "GIRLY HAIR OIL 120ML",
@@ -37137,7 +37137,7 @@
   },
   "GIRLY HAIR SHAMPOO 250 ML": {
     "name": "GIRLY HAIR SHAMPOO 250 ML",
-    "price": "170L.E"
+    "price": "230L.E"
   },
   "GIT 20 CAPS.": {
     "name": "GIT 20 CAPS.",
@@ -41953,15 +41953,15 @@
   },
   "HYDRENSA CLEANSING GEL 200 ML": {
     "name": "HYDRENSA CLEANSING GEL 200 ML",
-    "price": "155L.E"
+    "price": "165L.E"
   },
   "HYDRENSA LIP BALM 5 GM": {
     "name": "HYDRENSA LIP BALM 5 GM",
-    "price": "95L.E"
+    "price": "99L.E"
   },
   "HYDRENSA MOISTURIZING CREAM 200 ML": {
     "name": "HYDRENSA MOISTURIZING CREAM 200 ML",
-    "price": "195L.E"
+    "price": "215L.E"
   },
   "HYDRETIC 12.5MG 30 TAB.": {
     "name": "HYDRETIC 12.5MG 30 TAB.",
@@ -52253,7 +52253,7 @@
   },
   "MAALOX 20 ORAL SACHET SUSP.": {
     "name": "MAALOX 20 ORAL SACHET SUSP.",
-    "price": "120L.E"
+    "price": "240L.E"
   },
   "MAALOX CONTROL 20 MG 14 TABS. (N/A)": {
     "name": "MAALOX CONTROL 20 MG 14 TABS. (N/A)",
@@ -53533,11 +53533,11 @@
   },
   "MARVY C ORAL DROPS 15 ML": {
     "name": "MARVY C ORAL DROPS 15 ML",
-    "price": "40L.E"
+    "price": "50L.E"
   },
   "MARVY D ORAL DROPS 15 ML": {
     "name": "MARVY D ORAL DROPS 15 ML",
-    "price": "60L.E"
+    "price": "90L.E"
   },
   "MASA CREAM 50 GM": {
     "name": "MASA CREAM 50 GM",
@@ -53733,7 +53733,7 @@
   },
   "MATRIX CREAM 75 GM": {
     "name": "MATRIX CREAM 75 GM",
-    "price": "135L.E"
+    "price": "260L.E"
   },
   "MATROCOND 0.03% EYE DROPS 3 ML": {
     "name": "MATROCOND 0.03% EYE DROPS 3 ML",
@@ -60257,7 +60257,7 @@
   },
   "NEOPAUSIL 30 CAPS.": {
     "name": "NEOPAUSIL 30 CAPS.",
-    "price": "350L.E"
+    "price": "375L.E"
   },
   "NEOPHOS 1GM VIAL(N/A)": {
     "name": "NEOPHOS 1GM VIAL(N/A)",
@@ -82669,7 +82669,7 @@
   },
   "SLIMMER SWEETENER 300 SACHETS": {
     "name": "SLIMMER SWEETENER 300 SACHETS",
-    "price": "270L.E"
+    "price": "435L.E"
   },
   "SLIMMER SWEETENER 50 SACHETS": {
     "name": "SLIMMER SWEETENER 50 SACHETS",
@@ -94689,11 +94689,11 @@
   },
   "VENTOCOUGH SYRUP 125 ML": {
     "name": "VENTOCOUGH SYRUP 125 ML",
-    "price": "30L.E"
+    "price": "35L.E"
   },
   "VENTOCOUGH WITHOUT SUGAR SYRUP 125ML": {
     "name": "VENTOCOUGH WITHOUT SUGAR SYRUP 125ML",
-    "price": "30L.E"
+    "price": "27L.E"
   },
   "VENTOHERB SYRUP 120 ML": {
     "name": "VENTOHERB SYRUP 120 ML",
@@ -101645,7 +101645,7 @@
   },
   "9999999999": {
     "name": "9999999999",
-    "price": "7.5L.E"
+    "price": "32.5L.E"
   },
   "AMYLOFORT 3000U.CEIP 120ML SYRUP": {
     "name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
@@ -101673,14 +101673,46 @@
   },
   "LENIS-TRYPS 20 TABS": {
     "name": "LENIS-TRYPS 20 TABS",
-    "price": "180"
+    "price": "180L.E"
   },
   "MUCOLIBER 100ML SYRUP": {
     "name": "MUCOLIBER 100ML SYRUP",
-    "price": "65"
+    "price": ""
   },
   "VIOPEA 600MG 20 CAPS": {
     "name": "VIOPEA 600MG 20 CAPS",
-    "price": "240"
+    "price": "240L.E"
+  },
+  "ACC LONG 600MG 10 EFFERVESCENT TAB.": {
+    "name": "ACC LONG 600MG 10 EFFERVESCENT TAB.",
+    "price": "91"
+  },
+  "CIPRODUR XR 7 TABS": {
+    "name": "CIPRODUR XR 7 TABS",
+    "price": "87"
+  },
+  "MUCOLIBER 120ML SYRUP": {
+    "name": "MUCOLIBER 120ML SYRUP",
+    "price": "65"
+  },
+  "OPTIVITAMIN 60 TABS": {
+    "name": "OPTIVITAMIN 60 TABS",
+    "price": "500"
+  },
+  "OXASEIRO 120ML MASSAGE SPRAY": {
+    "name": "OXASEIRO 120ML MASSAGE SPRAY",
+    "price": "185"
+  },
+  "TORVAST 10MG 14 TABS": {
+    "name": "TORVAST 10MG 14 TABS",
+    "price": "29"
+  },
+  "TORVAST 20MG 14 TABS": {
+    "name": "TORVAST 20MG 14 TABS",
+    "price": "46"
+  },
+  "TRITACE COMP LS 2.5/12.5MG 28 TAB.": {
+    "name": "TRITACE COMP LS 2.5/12.5MG 28 TAB.",
+    "price": "140"
   }
 }

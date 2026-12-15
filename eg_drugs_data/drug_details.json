@@ -55050,7 +55050,7 @@
   "FAST FREEZE MASSAGE SPRAY 200 ML": {
     "search_name": "FAST FREEZE MASSAGE SPRAY 200 ML",
     "name": "FAST FREEZE MASSAGE SPRAY 200 ML",
-    "price": "250L.E",
+    "price": "295L.E",
     "information": "soothes pain in aching muscles with a cooling sensation that penetrates into deep tissue fibers.",
     "category": "massage"
   },
@@ -104190,7 +104190,7 @@
   "NASH NOCT 30 TAPS": {
     "search_name": "NASH NOCT 30 TAPS",
     "name": "NASH NOCT 30 TAPS",
-    "price": "105L.E",
+    "price": "165L.E",
     "information": "Dietary supplement",
     "category": "supports normal sleep cycle"
   },
@@ -105898,7 +105898,7 @@
   "NERMOSTAR SHAMPOO 120 ML": {
     "search_name": "NERMOSTAR SHAMPOO 120 ML",
     "name": "NERMOSTAR SHAMPOO 120 ML",
-    "price": "110L.E",
+    "price": "125L.E",
     "information": "hair care",
     "category": ""
   },
@@ -178001,5 +178001,54 @@
     "price": "140L.E",
     "information": "This combination product contains two active ingredients: ramipril and hydrochlorothiazide. Ramipril belongs to the class of medications called ACE inhibitors. It works by relaxing blood vessels and by making the heart pump more efficiently. Hydrochlorothiazide belongs to the class of medications known as diuretics or. \"water pills\" and helps control blood pressure by getting rid of excess salt and water.^^Ramipril - hydrochlorothiazide is used to treat high blood pressure. This combination medication is prescribed when your doctor feels it is appropriate for you to be taking both medications and you have taken ramipril and hydrochlorothiazide as separate medications without any problems. It may take 2 to 4 weeks to see the full effects of this medication.",
     "category": "anti-hypertensive.combined ace with diuretic"
+  },
+  "HALONORM 10 SACHETS": {
+    "search_name": "HALONORM 10 SACHETS",
+    "name": "HALONORM 10 SACHETS",
+    "price": "130L.E",
+    "information": "DIURETIC",
+    "category": "diuretic, antioxidant"
+  },
+  "HEVY D 1000 I.U 30 TABS": {
+    "search_name": "HEVY D 1000 I.U 30 TABS",
+    "name": "HEVY D 1000 I.U 30 TABS",
+    "price": "150L.E",
+    "information": "Active form of vitamin D,,,,, for treatment of vitamin D deficiency or. Insufficiency refractory rickets,, important for pregnancy woman for spinal and dental development",
+    "category": "vitamin d3"
+  },
+  "JOANNA 200ML BODY LOTION": {
+    "search_name": "JOANNA 200ML BODY LOTION",
+    "name": "JOANNA 200ML BODY LOTION",
+    "price": "200L.E",
+    "information": "A moisturizing lotion helps to maintain skin hydration, prevent dryness,and keep the skin soft, smooth, and comfortable.",
+    "category": "moisturizing body lotion"
+  },
+  "JOANNA BABY 200ML BODY LOTION": {
+    "search_name": "JOANNA BABY 200ML BODY LOTION",
+    "name": "JOANNA BABY 200ML BODY LOTION",
+    "price": "200L.E",
+    "information": "A moisturizing lotion specially formulated for a baby s delicate skin. It helps maintain skin hydration, prevent dryness, and keep the skin soft, smooth, and comfortable.",
+    "category": "moisturizing body lotion"
+  },
+  "JOANNA BABY 200ML OIL": {
+    "search_name": "JOANNA BABY 200ML OIL",
+    "name": "JOANNA BABY 200ML OIL",
+    "price": "200L.E",
+    "information": "A gentle oil-based skincare product designed to moisturize and soften baby s delicate skin. It helps maintain skin hydration, protect against moisture loss, and leave the skin feeling smooth and soft.",
+    "category": "baby oil"
+  },
+  "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL": {
+    "search_name": "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL",
+    "name": "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL",
+    "price": "250L.E",
+    "information": "A cleansing product designed for both hair and body use. It gently removes dirt, excess oil, sweat, and impurities from hair, scalp, and skin, leaving them clean and refreshed.",
+    "category": "baby shampoo and shower gel"
+  },
+  "NAVIGONERVE 30 TABS": {
+    "search_name": "NAVIGONERVE 30 TABS",
+    "name": "NAVIGONERVE 30 TABS",
+    "price": "470L.E",
+    "information": "Supports nervous system health",
+    "category": "food supplements"
   }
 }

@@ -31449,7 +31449,7 @@
   },
   "FAST FREEZE MASSAGE SPRAY 200 ML": {
     "name": "FAST FREEZE MASSAGE SPRAY 200 ML",
-    "price": "250L.E"
+    "price": "295L.E"
   },
   "FAST FREEZE OMEGA 3 & MAGNESIUM GEL": {
     "name": "FAST FREEZE OMEGA 3 & MAGNESIUM GEL",
@@ -59525,7 +59525,7 @@
   },
   "NASH NOCT 30 TAPS": {
     "name": "NASH NOCT 30 TAPS",
-    "price": "105L.E"
+    "price": "165L.E"
   },
   "NASH S BICARB 1000MG 30 CAPS": {
     "name": "NASH S BICARB 1000MG 30 CAPS",
@@ -60501,7 +60501,7 @@
   },
   "NERMOSTAR SHAMPOO 120 ML": {
     "name": "NERMOSTAR SHAMPOO 120 ML",
-    "price": "110L.E"
+    "price": "125L.E"
   },
   "NEROSCHIZ 1MG/ML SYRUP 30 ML": {
     "name": "NEROSCHIZ 1MG/ML SYRUP 30 ML",
@@ -101685,34 +101685,62 @@
   },
   "ACC LONG 600MG 10 EFFERVESCENT TAB.": {
     "name": "ACC LONG 600MG 10 EFFERVESCENT TAB.",
-    "price": "91"
+    "price": "91L.E"
   },
   "CIPRODUR XR 7 TABS": {
     "name": "CIPRODUR XR 7 TABS",
-    "price": "87"
+    "price": "87L.E"
   },
   "MUCOLIBER 120ML SYRUP": {
     "name": "MUCOLIBER 120ML SYRUP",
-    "price": "65"
+    "price": "65L.E"
   },
   "OPTIVITAMIN 60 TABS": {
     "name": "OPTIVITAMIN 60 TABS",
-    "price": "500"
+    "price": "500L.E"
   },
   "OXASEIRO 120ML MASSAGE SPRAY": {
     "name": "OXASEIRO 120ML MASSAGE SPRAY",
-    "price": "185"
+    "price": "185L.E"
   },
   "TORVAST 10MG 14 TABS": {
     "name": "TORVAST 10MG 14 TABS",
-    "price": "29"
+    "price": "29L.E"
   },
   "TORVAST 20MG 14 TABS": {
     "name": "TORVAST 20MG 14 TABS",
-    "price": "46"
+    "price": "46L.E"
   },
   "TRITACE COMP LS 2.5/12.5MG 28 TAB.": {
     "name": "TRITACE COMP LS 2.5/12.5MG 28 TAB.",
-    "price": "140"
+    "price": "140L.E"
+  },
+  "HALONORM 10 SACHETS": {
+    "name": "HALONORM 10 SACHETS",
+    "price": "130"
+  },
+  "HEVY D 1000 I.U 30 TABS": {
+    "name": "HEVY D 1000 I.U 30 TABS",
+    "price": "150"
+  },
+  "JOANNA 200ML BODY LOTION": {
+    "name": "JOANNA 200ML BODY LOTION",
+    "price": "200"
+  },
+  "JOANNA BABY 200ML BODY LOTION": {
+    "name": "JOANNA BABY 200ML BODY LOTION",
+    "price": "200"
+  },
+  "JOANNA BABY 200ML OIL": {
+    "name": "JOANNA BABY 200ML OIL",
+    "price": "200"
+  },
+  "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL": {
+    "name": "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL",
+    "price": "250"
+  },
+  "NAVIGONERVE 30 TABS": {
+    "name": "NAVIGONERVE 30 TABS",
+    "price": "470"
   }
 }

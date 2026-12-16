@@ -8331,10 +8331,10 @@
   },
   "ANDRIOL 40MG 20 CAPS": {
     "search_name": "ANDRIOL 40MG 20 CAPS",
-    "name": "ANDRIOL 40MG 20 CAPS",
-    "price": "40L.E",
-    "information": "ABOUT TESTOSTERONE A STEROID HORMONE, ANDROGEN. MECHANISM OF ACTION OF TESTOSTERONE TESTOSTERONE AND IT`S REDUCED FORM; DIHYDROTESTOSTERONE BINDS WITH CYTOPLASMIC TESTOSTERONE RECEPTORS IN ANDROGEN RESPONSIVE ORGANS AND TISSUES AND FORMS HORMONE RECEPTOR COMPLEX. THIS HORMONE-RECEPTOR COMPLEX BINDS WITH DNA AND ENHANCES DNA TRANSCRIPTION AND FORMATION OF MRNA WHICH ULTIMATELY LEADS TO MODIFICATION OF PROTEIN SYNTHESIS. IT PROMOTES GROWTH AND DEVELOPMENT OF MALE SEX ORGANS AND SECONDARY SEXUAL CHARACTERS AND MAINTAINS PROPER SEXUAL FUNCTIONING. IT ALSO EXERTS ANABOLIC EFFECT ON SKELETON AND SKELETAL MUSCLES AND ACCELERATES ERYTHROPOIESIS. IT ALSO EXCERTS INHIBITORY, ANTIESTROGENIC EFFECTS ON HORMONE RESPONSIVE BREAST TUMORS AND METASTASES.",
-    "category": "androgen"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "ANDROCUR 50MG 20 TAB.": {
     "search_name": "ANDROCUR 50MG 20 TAB.",
@@ -18685,7 +18685,7 @@
   "BIOFILM GEL 60 GM": {
     "search_name": "BIOFILM GEL 60 GM",
     "name": "BIOFILM GEL 60 GM",
-    "price": "80L.E",
+    "price": "90L.E",
     "information": "Fast pain relief",
     "category": "massage gel"
   },
@@ -56366,7 +56366,7 @@
   "FEROMATCH 30 CAPS": {
     "search_name": "FEROMATCH 30 CAPS",
     "name": "FEROMATCH 30 CAPS",
-    "price": "144L.E",
+    "price": "174L.E",
     "information": "Dietary supplement Contributes to the normal formation of hemoglobin and red blood cells. Supports immune system health. Helps reduce tiredness and fatigue. Antioxidant.",
     "category": "iron with multivitamin"
   },
@@ -100123,7 +100123,7 @@
   "MODRICAL 30 F.C. TABS.": {
     "search_name": "MODRICAL 30 F.C. TABS.",
     "name": "MODRICAL 30 F.C. TABS.",
-    "price": "144L.E",
+    "price": "174L.E",
     "information": "Modrical is a powerful dietary supplement containing calcium, magnesium, vitamin D3, and zinc formulated to support strong and healthy bones.",
     "category": "calcium supplement with vitamins"
   },
@@ -155296,10 +155296,10 @@
   },
   "TESTONE-E 3 I.M. OILY AMP.": {
     "search_name": "TESTONE-E 3 I.M. OILY AMP.",
-    "name": "TESTONE-E 3 I.M. OILY AMP.",
-    "price": "13.5L.E",
-    "information": "TESTOSTERONE PROPIONATE ... 25 mg VITAMIN E ... 50 mg",
-    "category": "androgen"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "TESTONON 250MG/ML I.M 1 OILY AMP.": {
     "search_name": "TESTONON 250MG/ML I.M 1 OILY AMP.",
@@ -177753,7 +177753,7 @@
   "9999999999": {
     "search_name": "9999999999",
     "name": "9999999999",
-    "price": "32.5L.E",
+    "price": "7.5L.E",
     "information": "",
     "category": ""
   },
@@ -178050,5 +178050,47 @@
     "price": "470L.E",
     "information": "Supports nervous system health",
     "category": "food supplements"
+  },
+  "AINOLACTI 30 H.G. CAPS.": {
+    "search_name": "AINOLACTI 30 H.G. CAPS.",
+    "name": "AINOLACTI 30 H.G. CAPS.",
+    "price": "150L.E",
+    "information": "Each capsule contains: -Ferrous bisglycinate .... 24 mg -Lactoferrin ... 50 mg -Folic acid ... 500 mcg -Vitamin B6 ... Vitamin B12 Dose: 1 capsule daily",
+    "category": "iron supplement"
+  },
+  "ANDRIOL 40MG 20 CAPS (N/A)": {
+    "search_name": "ANDRIOL 40MG 20 CAPS (N/A)",
+    "name": "ANDRIOL 40MG 20 CAPS (N/A)",
+    "price": "40L.E",
+    "information": "ABOUT TESTOSTERONE A STEROID HORMONE, ANDROGEN. MECHANISM OF ACTION OF TESTOSTERONE TESTOSTERONE AND IT`S REDUCED FORM; DIHYDROTESTOSTERONE BINDS WITH CYTOPLASMIC TESTOSTERONE RECEPTORS IN ANDROGEN RESPONSIVE ORGANS AND TISSUES AND FORMS HORMONE RECEPTOR COMPLEX. THIS HORMONE-RECEPTOR COMPLEX BINDS WITH DNA AND ENHANCES DNA TRANSCRIPTION AND FORMATION OF MRNA WHICH ULTIMATELY LEADS TO MODIFICATION OF PROTEIN SYNTHESIS. IT PROMOTES GROWTH AND DEVELOPMENT OF MALE SEX ORGANS AND SECONDARY SEXUAL CHARACTERS AND MAINTAINS PROPER SEXUAL FUNCTIONING. IT ALSO EXERTS ANABOLIC EFFECT ON SKELETON AND SKELETAL MUSCLES AND ACCELERATES ERYTHROPOIESIS. IT ALSO EXCERTS INHIBITORY, ANTIESTROGENIC EFFECTS ON HORMONE RESPONSIVE BREAST TUMORS AND METASTASES.",
+    "category": "androgen"
+  },
+  "EMNCAL 30 F.C. TABS.": {
+    "search_name": "EMNCAL 30 F.C. TABS.",
+    "name": "EMNCAL 30 F.C. TABS.",
+    "price": "150L.E",
+    "information": "Each tablet contains: -Calcium carbonate ... 500 mg -Magnesium citrate ... 180 mg -Vitamin D3 ... 200 I.U. Use: 1 to 3 tablets with meals",
+    "category": "calcium supplement"
+  },
+  "OLEVAZED MASSAGE CREAM 30 ML": {
+    "search_name": "OLEVAZED MASSAGE CREAM 30 ML",
+    "name": "OLEVAZED MASSAGE CREAM 30 ML",
+    "price": "75L.E",
+    "information": "Indications: -Rheumatoid Arthritis -Low Back Pain -Spondylosis Use: Apply 3 times daily",
+    "category": "massage"
+  },
+  "TESTONE-E 3 I.M. OILY AMP. (N/A)": {
+    "search_name": "TESTONE-E 3 I.M. OILY AMP. (N/A)",
+    "name": "TESTONE-E 3 I.M. OILY AMP. (N/A)",
+    "price": "13.5L.E",
+    "information": "TESTOSTERONE PROPIONATE ... 25 mg VITAMIN E ... 50 mg",
+    "category": "androgen"
+  },
+  "TESTOPOTEN 180MG/ML 3 I.M. AMP.": {
+    "search_name": "TESTOPOTEN 180MG/ML 3 I.M. AMP.",
+    "name": "TESTOPOTEN 180MG/ML 3 I.M. AMP.",
+    "price": "126L.E",
+    "information": "What is Testosterone enanthate used for? -Low testosterone (hypogonadism) in males -Delayed puberty in males -Metastatic breast cancer that have spread to the bones in females who ve started menopause in the past 1 to 5 years",
+    "category": "androgen"
   }
 }

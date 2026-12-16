@@ -4745,7 +4745,7 @@
   },
   "ANDRIOL 40MG 20 CAPS": {
     "name": "ANDRIOL 40MG 20 CAPS",
-    "price": "40L.E"
+    "price": ""
   },
   "ANDROCUR 50MG 20 TAB.": {
     "name": "ANDROCUR 50MG 20 TAB.",
@@ -10641,7 +10641,7 @@
   },
   "BIOFILM GEL 60 GM": {
     "name": "BIOFILM GEL 60 GM",
-    "price": "80L.E"
+    "price": "90L.E"
   },
   "BIOFLEX MASSAGE CREAM 60 GM": {
     "name": "BIOFLEX MASSAGE CREAM 60 GM",
@@ -32201,7 +32201,7 @@
   },
   "FEROMATCH 30 CAPS": {
     "name": "FEROMATCH 30 CAPS",
-    "price": "144L.E"
+    "price": "174L.E"
   },
   "FEROMORO 20 SACHETS": {
     "name": "FEROMORO 20 SACHETS",
@@ -57201,7 +57201,7 @@
   },
   "MODRICAL 30 F.C. TABS.": {
     "name": "MODRICAL 30 F.C. TABS.",
-    "price": "144L.E"
+    "price": "174L.E"
   },
   "MODULEN IBD MILK 400 GM": {
     "name": "MODULEN IBD MILK 400 GM",
@@ -88721,7 +88721,7 @@
   },
   "TESTONE-E 3 I.M. OILY AMP.": {
     "name": "TESTONE-E 3 I.M. OILY AMP.",
-    "price": "13.5L.E"
+    "price": ""
   },
   "TESTONON 250MG/ML I.M 1 OILY AMP.": {
     "name": "TESTONON 250MG/ML I.M 1 OILY AMP.",
@@ -101645,7 +101645,7 @@
   },
   "9999999999": {
     "name": "9999999999",
-    "price": "32.5L.E"
+    "price": "7.5L.E"
   },
   "AMYLOFORT 3000U.CEIP 120ML SYRUP": {
     "name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
@@ -101717,30 +101717,54 @@
   },
   "HALONORM 10 SACHETS": {
     "name": "HALONORM 10 SACHETS",
-    "price": "130"
+    "price": "130L.E"
   },
   "HEVY D 1000 I.U 30 TABS": {
     "name": "HEVY D 1000 I.U 30 TABS",
-    "price": "150"
+    "price": "150L.E"
   },
   "JOANNA 200ML BODY LOTION": {
     "name": "JOANNA 200ML BODY LOTION",
-    "price": "200"
+    "price": "200L.E"
   },
   "JOANNA BABY 200ML BODY LOTION": {
     "name": "JOANNA BABY 200ML BODY LOTION",
-    "price": "200"
+    "price": "200L.E"
   },
   "JOANNA BABY 200ML OIL": {
     "name": "JOANNA BABY 200ML OIL",
-    "price": "200"
+    "price": "200L.E"
   },
   "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL": {
     "name": "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL",
-    "price": "250"
+    "price": "250L.E"
   },
   "NAVIGONERVE 30 TABS": {
     "name": "NAVIGONERVE 30 TABS",
-    "price": "470"
+    "price": "470L.E"
+  },
+  "AINOLACTI 30 H.G. CAPS.": {
+    "name": "AINOLACTI 30 H.G. CAPS.",
+    "price": "150"
+  },
+  "ANDRIOL 40MG 20 CAPS (N/A)": {
+    "name": "ANDRIOL 40MG 20 CAPS (N/A)",
+    "price": "40"
+  },
+  "EMNCAL 30 F.C. TABS.": {
+    "name": "EMNCAL 30 F.C. TABS.",
+    "price": "150"
+  },
+  "OLEVAZED MASSAGE CREAM 30 ML": {
+    "name": "OLEVAZED MASSAGE CREAM 30 ML",
+    "price": "75"
+  },
+  "TESTONE-E 3 I.M. OILY AMP. (N/A)": {
+    "name": "TESTONE-E 3 I.M. OILY AMP. (N/A)",
+    "price": "13.5"
+  },
+  "TESTOPOTEN 180MG/ML 3 I.M. AMP.": {
+    "name": "TESTOPOTEN 180MG/ML 3 I.M. AMP.",
+    "price": "126"
   }
 }

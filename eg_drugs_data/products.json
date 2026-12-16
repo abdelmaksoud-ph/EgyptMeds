@@ -10889,7 +10889,7 @@
   },
   "BIORUN MASSAGE SPRAY 100 ML": {
     "name": "BIORUN MASSAGE SPRAY 100 ML",
-    "price": "279L.E"
+    "price": "299L.E"
   },
   "BIOSERTAZOL 2% TOP. CREAM 30 GM": {
     "name": "BIOSERTAZOL 2% TOP. CREAM 30 GM",
@@ -13513,7 +13513,7 @@
   },
   "CALFOOD D3 FILM COATED 30TABS": {
     "name": "CALFOOD D3 FILM COATED 30TABS",
-    "price": "219L.E"
+    "price": "249L.E"
   },
   "CALGARO 20 CAPS.": {
     "name": "CALGARO 20 CAPS.",
@@ -16685,7 +16685,7 @@
   },
   "CHEMOTRYPSIN 20 TABS": {
     "name": "CHEMOTRYPSIN 20 TABS",
-    "price": "169L.E"
+    "price": "199L.E"
   },
   "CHEMTHERAZ 100 MG 5 CAPS.": {
     "name": "CHEMTHERAZ 100 MG 5 CAPS.",
@@ -59969,7 +59969,7 @@
   },
   "NEBRAZYM 20 TABS": {
     "name": "NEBRAZYM 20 TABS",
-    "price": "130L.E"
+    "price": "150L.E"
   },
   "NEBRI FIT 30 CAPS.": {
     "name": "NEBRI FIT 30 CAPS.",
@@ -60605,7 +60605,7 @@
   },
   "NERVO DREAM 20 CAPSULES": {
     "name": "NERVO DREAM 20 CAPSULES",
-    "price": "200L.E"
+    "price": "240L.E"
   },
   "NERVOACID 30 CAPS.": {
     "name": "NERVOACID 30 CAPS.",
@@ -65897,7 +65897,7 @@
   },
   "ORTHOMERIC POWDER 10 SACHETS": {
     "name": "ORTHOMERIC POWDER 10 SACHETS",
-    "price": "329L.E"
+    "price": "389L.E"
   },
   "ORTHOVISC 15MG/ML INTRA-ARTICULAR PREFILLED SYRINGE": {
     "name": "ORTHOVISC 15MG/ML INTRA-ARTICULAR PREFILLED SYRINGE",
@@ -70285,11 +70285,11 @@
   },
   "POMIRJA GEL 100 GM": {
     "name": "POMIRJA GEL 100 GM",
-    "price": "229L.E"
+    "price": ""
   },
   "POMIRJA GEL 50 GM": {
     "name": "POMIRJA GEL 50 GM",
-    "price": "119L.E"
+    "price": ""
   },
   "PONAGIC FORTE 500MG 10 F.C. TAB.": {
     "name": "PONAGIC FORTE 500MG 10 F.C. TAB.",
@@ -101745,26 +101745,42 @@
   },
   "AINOLACTI 30 H.G. CAPS.": {
     "name": "AINOLACTI 30 H.G. CAPS.",
-    "price": "150"
+    "price": "150L.E"
   },
   "ANDRIOL 40MG 20 CAPS (N/A)": {
     "name": "ANDRIOL 40MG 20 CAPS (N/A)",
-    "price": "40"
+    "price": "40L.E"
   },
   "EMNCAL 30 F.C. TABS.": {
     "name": "EMNCAL 30 F.C. TABS.",
-    "price": "150"
+    "price": "150L.E"
   },
   "OLEVAZED MASSAGE CREAM 30 ML": {
     "name": "OLEVAZED MASSAGE CREAM 30 ML",
-    "price": "75"
+    "price": "75L.E"
   },
   "TESTONE-E 3 I.M. OILY AMP. (N/A)": {
     "name": "TESTONE-E 3 I.M. OILY AMP. (N/A)",
-    "price": "13.5"
+    "price": "13.5L.E"
   },
   "TESTOPOTEN 180MG/ML 3 I.M. AMP.": {
     "name": "TESTOPOTEN 180MG/ML 3 I.M. AMP.",
-    "price": "126"
+    "price": "126L.E"
+  },
+  "ANGIOTRIM 35MG 30 TABS": {
+    "name": "ANGIOTRIM 35MG 30 TABS",
+    "price": "60"
+  },
+  "OCADIBONE 30 TABS": {
+    "name": "OCADIBONE 30 TABS",
+    "price": "150"
+  },
+  "POMIRJA 100GM GEL": {
+    "name": "POMIRJA 100GM GEL",
+    "price": "249"
+  },
+  "POMIRJA 50GM GEL": {
+    "name": "POMIRJA 50GM GEL",
+    "price": "129"
   }
 }

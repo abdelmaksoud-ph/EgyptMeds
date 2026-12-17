@@ -101733,7 +101733,7 @@
   },
   "JOANNA BABY 200ML OIL": {
     "name": "JOANNA BABY 200ML OIL",
-    "price": "200L.E"
+    "price": ""
   },
   "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL": {
     "name": "JOANNA BABY 200ML SHAMPOO AND SHOWER GEL",
@@ -101769,18 +101769,26 @@
   },
   "ANGIOTRIM 35MG 30 TABS": {
     "name": "ANGIOTRIM 35MG 30 TABS",
-    "price": "60"
+    "price": "60L.E"
   },
   "OCADIBONE 30 TABS": {
     "name": "OCADIBONE 30 TABS",
-    "price": "150"
+    "price": "150L.E"
   },
   "POMIRJA 100GM GEL": {
     "name": "POMIRJA 100GM GEL",
-    "price": "249"
+    "price": "249L.E"
   },
   "POMIRJA 50GM GEL": {
     "name": "POMIRJA 50GM GEL",
-    "price": "129"
+    "price": "129L.E"
+  },
+  "JOANNA BABY 100ML OIL": {
+    "name": "JOANNA BABY 100ML OIL",
+    "price": "200"
+  },
+  "OSTEOPRIVA 30 TABS": {
+    "name": "OSTEOPRIVA 30 TABS",
+    "price": "145"
   }
 }

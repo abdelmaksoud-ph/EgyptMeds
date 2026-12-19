@@ -94998,15 +94998,15 @@
   },
   "MEDEXAFLAM 15MG 30 TABS. (N/A)": {
     "search_name": "MEDEXAFLAM 15MG 30 TABS. (N/A)",
-    "name": "MEDEXAFLAM 15MG 30 TABS. (N/A)",
-    "price": "36L.E",
-    "information": "about meloxicam^nsaid thiazole derivative oxicam class analgesic anti-inflammatory.^^mechanism of action of meloxicam^this drug reduces the prostaglandin synthesis peripherally by inhibiting cox1 & cox2 isoenzymes. this results its antinflammatory action. it is a preferential cox2 inhibitor. it also inhibits txa2 production.^^indications for meloxicam^1. rheumatoid arthritis ^2. osteoarthritis ^3. ankylosing spondylitis ^4. acute gout",
-    "category": "nsaid.oxicam"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "MEDEXAFLAM 15MG/1.5ML 3 AMP.": {
     "search_name": "MEDEXAFLAM 15MG/1.5ML 3 AMP.",
     "name": "MEDEXAFLAM 15MG/1.5ML 3 AMP.",
-    "price": "21L.E",
+    "price": "39L.E",
     "information": "ABOUT MELOXICAM NSAID, THIAZOLE DERIVATIVE, OXICAM CLASS, ANALGESIC,ANTI-INFLAMMATORY. MECHANISM OF ACTION OF MELOXICAM THIS DRUG REDUCES THE PROSTAGLANDIN SYNTHESIS PERIPHERALLY BY INHIBITING COX1 & COX2 ISOENZYMES. THIS RESULTS ITS ANTINFLAMMATORY ACTION. IT IS A PREFERENTIAL COX2 INHIBITOR. IT ALSO INHIBITS TXA2 PRODUCTION. INDICATIONS FOR MELOXICAM 1. RHEUMATOID ARTHRITIS 2. OSTEOARTHRITIS 3. ANKYLOSING SPONDYLITIS 4. ACUTE GOUT",
     "category": "nsaid.oxicam"
   },
@@ -131448,16 +131448,16 @@
   "REPARIL - N GEL 40 GM": {
     "search_name": "REPARIL - N GEL 40 GM",
     "name": "REPARIL - N GEL 40 GM",
-    "price": "92L.E",
+    "price": "70L.E",
     "information": "indications :^- in cases of contusions crush injuries sprains .bruises haematoma and tenosynovitis.^- painful conditions of the vertebral column (disc lesions neck pain lumbago sciatica).^- in superficial thrombophlebitis varicose veins for care of^- the veins after injections or. infusions.^^contraindications :^hypersensitivity to any of the drug components. reparil-gel n should not be applied to eyes broken skin mucous membranes or. skin areas exposed to radiotherapy.",
     "category": "nsaid.antirehumatic.salicylates"
   },
   "REPARIL 40 MG 40 ENTERIC COATED TABS.": {
     "search_name": "REPARIL 40 MG 40 ENTERIC COATED TABS.",
-    "name": "REPARIL 40 MG 40 ENTERIC COATED TABS.",
-    "price": "92L.E",
-    "information": "Indications / Uses ^Reduction of localised swelling following injuries. ^^Dosage / Direction for Use ^Adults and Adolescents >14 years: 1 tab 3 times daily after meals with some fluid.^^Pharmacology: Pharmacodynamics: The target site of amorphous aescin is the vascular wall. In pathologically raised permeability amorphous aescin inhibits exudation by reducing the extravasation of fluid into the tissue and accelerating the subsidence of oedema. The mode of action is based on changes in the permeability of the affected capillary walls. In addition amorphous aescin raises capillary resistance inhibits inflammatory processes and improves microcirculation.",
-    "category": "capillary-stabilising agents"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "REPARIL ICE APRAY 200 ML": {
     "search_name": "REPARIL ICE APRAY 200 ML",
@@ -151545,7 +151545,7 @@
   "SUPRANE 100% LIQUID FOR INHALATION 240 ML": {
     "search_name": "SUPRANE 100% LIQUID FOR INHALATION 240 ML",
     "name": "SUPRANE 100% LIQUID FOR INHALATION 240 ML",
-    "price": "1500L.E",
+    "price": "3900L.E",
     "information": "ABOUT DESFLURANE HIGHLY FLUORINATED METHYL ETHYL ETHER(HALOGENATED ETHER ANESTHETIC), NEUROPROTECTIVE AGENTS, GENERAL INHALATION (VOLATILE LIQUID )ANESTHETIC.",
     "category": "general anesthetic"
   },
@@ -163515,7 +163515,7 @@
   "VALDO CREAM 40 GM": {
     "search_name": "VALDO CREAM 40 GM",
     "name": "VALDO CREAM 40 GM",
-    "price": "60L.E",
+    "price": "120L.E",
     "information": "skin care",
     "category": ""
   },
@@ -164809,10 +164809,10 @@
   },
   "VAXATO 10 MG 10 TABS.": {
     "search_name": "VAXATO 10 MG 10 TABS.",
-    "name": "",
-    "price": "",
-    "information": "",
-    "category": ""
+    "name": "VAXATO 10 MG 10 TABS.",
+    "price": "170L.E",
+    "information": "Rivaroxaban is used for: Preventing and treating blood clots in certain patients. It is also used to reduce the risk of stroke and serious blood clots in certain patients with atrial fibrillation. Rivaroxaban is also used to treat and prevent deep vein thrombosis (DVT), which can lead to blood clots in the lungs (pulmonary embolism). Rivaroxaban is a direct factor Xa inhibitor. It works by blocking the formation of blood clots.",
+    "category": "antiplatlet.direct factor xa inhibitor"
   },
   "VAXATO 15 MG 30 TABS.": {
     "search_name": "VAXATO 15 MG 30 TABS.",
@@ -178134,5 +178134,33 @@
     "price": "145L.E",
     "information": "calciumcarponat 400mg + vit d3 200ul + zinc 5mg + magnesium .25mg +",
     "category": "multivitamin"
+  },
+  "MEDEXAFLAM 15MG 30 TABS.": {
+    "search_name": "MEDEXAFLAM 15MG 30 TABS.",
+    "name": "MEDEXAFLAM 15MG 30 TABS.",
+    "price": "54L.E",
+    "information": "about meloxicam^nsaid thiazole derivative oxicam class analgesic anti-inflammatory.^^mechanism of action of meloxicam^this drug reduces the prostaglandin synthesis peripherally by inhibiting cox1 & cox2 isoenzymes. this results its antinflammatory action. it is a preferential cox2 inhibitor. it also inhibits txa2 production.^^indications for meloxicam^1. rheumatoid arthritis ^2. osteoarthritis ^3. ankylosing spondylitis ^4. acute gout",
+    "category": "nsaid.oxicam"
+  },
+  "NAWRAS HAIR SHAMPOO 200 ML": {
+    "search_name": "NAWRAS HAIR SHAMPOO 200 ML",
+    "name": "NAWRAS HAIR SHAMPOO 200 ML",
+    "price": "175L.E",
+    "information": "Skin soothing shampoo with antibacterial activity to eliminate all hair bugs as lice and nits Indications 1- Elimination of all head insects such as lice and nits. 2- To treat scabies. 3- Disinfectant to prevent head insects. 4- Helps reduce itching, itching and irritation of the scalp. How to use Distribute an appropriate amount of Nawras lotion on the hair and scalp, especially behind the ears and the back of the neck. Leave Nawras lotion on the hair and scalp for about 10 minutes, then wash the scalp and hair with water, comb the hair with a fine-toothed comb to get rid of lice easily. Use when needed.",
+    "category": "hair care"
+  },
+  "REPARIL 40 MG 40 E.C. TABS.": {
+    "search_name": "REPARIL 40 MG 40 E.C. TABS.",
+    "name": "REPARIL 40 MG 40 E.C. TABS.",
+    "price": "144L.E",
+    "information": "Indications / Uses ^Reduction of localised swelling following injuries. ^^Dosage / Direction for Use ^Adults and Adolescents >14 years: 1 tab 3 times daily after meals with some fluid.^^Pharmacology: Pharmacodynamics: The target site of amorphous aescin is the vascular wall. In pathologically raised permeability amorphous aescin inhibits exudation by reducing the extravasation of fluid into the tissue and accelerating the subsidence of oedema. The mode of action is based on changes in the permeability of the affected capillary walls. In addition amorphous aescin raises capillary resistance inhibits inflammatory processes and improves microcirculation.",
+    "category": "capillary-stabilising agents"
+  },
+  "VAXATO 10 MG 20 TABS.": {
+    "search_name": "VAXATO 10 MG 20 TABS.",
+    "name": "VAXATO 10 MG 20 TABS.",
+    "price": "340L.E",
+    "information": "Rivaroxaban is used for: Preventing and treating blood clots in certain patients. It is also used to reduce the risk of stroke and serious blood clots in certain patients with atrial fibrillation. Rivaroxaban is also used to treat and prevent deep vein thrombosis (DVT), which can lead to blood clots in the lungs (pulmonary embolism). Rivaroxaban is a direct factor Xa inhibitor. It works by blocking the formation of blood clots.",
+    "category": "antiplatlet.direct factor xa inhibitor"
   }
 }

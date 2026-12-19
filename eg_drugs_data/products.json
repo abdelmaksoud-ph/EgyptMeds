@@ -54273,11 +54273,11 @@
   },
   "MEDEXAFLAM 15MG 30 TABS. (N/A)": {
     "name": "MEDEXAFLAM 15MG 30 TABS. (N/A)",
-    "price": "36L.E"
+    "price": ""
   },
   "MEDEXAFLAM 15MG/1.5ML 3 AMP.": {
     "name": "MEDEXAFLAM 15MG/1.5ML 3 AMP.",
-    "price": "21L.E"
+    "price": "39L.E"
   },
   "MEDEXAFLAM 7.5MG 20 TABS.": {
     "name": "MEDEXAFLAM 7.5MG 20 TABS.",
@@ -75101,11 +75101,11 @@
   },
   "REPARIL - N GEL 40 GM": {
     "name": "REPARIL - N GEL 40 GM",
-    "price": "92L.E"
+    "price": "70L.E"
   },
   "REPARIL 40 MG 40 ENTERIC COATED TABS.": {
     "name": "REPARIL 40 MG 40 ENTERIC COATED TABS.",
-    "price": "92L.E"
+    "price": ""
   },
   "REPARIL ICE APRAY 200 ML": {
     "name": "REPARIL ICE APRAY 200 ML",
@@ -86585,7 +86585,7 @@
   },
   "SUPRANE 100% LIQUID FOR INHALATION 240 ML": {
     "name": "SUPRANE 100% LIQUID FOR INHALATION 240 ML",
-    "price": "1500L.E"
+    "price": "3900L.E"
   },
   "SUPRANEM 500/500 MG VIAL FOR I.V. INF. (N/A)": {
     "name": "SUPRANEM 500/500 MG VIAL FOR I.V. INF. (N/A)",
@@ -93417,7 +93417,7 @@
   },
   "VALDO CREAM 40 GM": {
     "name": "VALDO CREAM 40 GM",
-    "price": "60L.E"
+    "price": "120L.E"
   },
   "VALDOXAN 25MG 14 F.C.TABS.": {
     "name": "VALDOXAN 25MG 14 F.C.TABS.",
@@ -94157,7 +94157,7 @@
   },
   "VAXATO 10 MG 10 TABS.": {
     "name": "VAXATO 10 MG 10 TABS.",
-    "price": ""
+    "price": "170L.E"
   },
   "VAXATO 15 MG 30 TABS.": {
     "name": "VAXATO 15 MG 30 TABS.",
@@ -101790,5 +101790,21 @@
   "OSTEOPRIVA 30 TABS": {
     "name": "OSTEOPRIVA 30 TABS",
     "price": "145L.E"
+  },
+  "MEDEXAFLAM 15MG 30 TABS.": {
+    "name": "MEDEXAFLAM 15MG 30 TABS.",
+    "price": "54"
+  },
+  "NAWRAS HAIR SHAMPOO 200 ML": {
+    "name": "NAWRAS HAIR SHAMPOO 200 ML",
+    "price": "175"
+  },
+  "REPARIL 40 MG 40 E.C. TABS.": {
+    "name": "REPARIL 40 MG 40 E.C. TABS.",
+    "price": "144"
+  },
+  "VAXATO 10 MG 20 TABS.": {
+    "name": "VAXATO 10 MG 20 TABS.",
+    "price": "340"
   }
 }

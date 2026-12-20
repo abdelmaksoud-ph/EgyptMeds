@@ -21926,7 +21926,7 @@
   "BRONCHODREAM 120 ML SYRUP": {
     "search_name": "BRONCHODREAM 120 ML SYRUP",
     "name": "BRONCHODREAM 120 ML SYRUP",
-    "price": "55L.E",
+    "price": "60L.E",
     "information": "Used for respiratory support, specifically to relieve coughs (dry o r productive), clear mucus (expectorant), soothe sore throats, and ease symptoms of colds, bronchitis, and upper respiratory tract inflammation by acting as antitussive (cough suppressant) and expectorant",
     "category": "expectorant and antitussive"
   },
@@ -64605,7 +64605,7 @@
   "GH-LASE 100 ML SYRUP": {
     "search_name": "GH-LASE 100 ML SYRUP",
     "name": "GH-LASE 100 ML SYRUP",
-    "price": "60L.E",
+    "price": "65L.E",
     "information": "Treatment and prevention of edema and inflammation. Additional antibiotic therapy in otorhinolaryngology, dentistry, orthopedics and traumatology. Respiratory complications of infectious diseases.",
     "category": "anti-inflammatory and anti-edematous"
   },
@@ -108320,7 +108320,7 @@
   "NODY ORAX MOUTH SPRAY 60 ML": {
     "search_name": "NODY ORAX MOUTH SPRAY 60 ML",
     "name": "NODY ORAX MOUTH SPRAY 60 ML",
-    "price": "50L.E",
+    "price": "60L.E",
     "information": "4 to 6 times daily for oral cavity care",
     "category": "oral care"
   },
@@ -177753,7 +177753,7 @@
   "9999999999": {
     "search_name": "9999999999",
     "name": "9999999999",
-    "price": "7.5L.E",
+    "price": "18L.E",
     "information": "",
     "category": ""
   },
@@ -178162,5 +178162,47 @@
     "price": "340L.E",
     "information": "Rivaroxaban is used for: Preventing and treating blood clots in certain patients. It is also used to reduce the risk of stroke and serious blood clots in certain patients with atrial fibrillation. Rivaroxaban is also used to treat and prevent deep vein thrombosis (DVT), which can lead to blood clots in the lungs (pulmonary embolism). Rivaroxaban is a direct factor Xa inhibitor. It works by blocking the formation of blood clots.",
     "category": "antiplatlet.direct factor xa inhibitor"
+  },
+  "AMYLOLYTIC 120ML SYRUP": {
+    "search_name": "AMYLOLYTIC 120ML SYRUP",
+    "name": "AMYLOLYTIC 120ML SYRUP",
+    "price": "65L.E",
+    "information": "Active ingredient each 10 ml : Alpha amylase 2000 U.CEIP/gm",
+    "category": "anti-inflammatory enzymes"
+  },
+  "BRAINOVA 120ML SYRUP": {
+    "search_name": "BRAINOVA 120ML SYRUP",
+    "name": "BRAINOVA 120ML SYRUP",
+    "price": "165L.E",
+    "information": "Contributes the normal function of heart and Brain",
+    "category": "multivitamin"
+  },
+  "CITROFLORIN 1GM 30 TABS": {
+    "search_name": "CITROFLORIN 1GM 30 TABS",
+    "name": "CITROFLORIN 1GM 30 TABS",
+    "price": "783L.E",
+    "information": "FERRIC CITRATE 1 GM FILM-COATED TABLETS FOR HYPERPHOSPHATEMIA AND IRON DEFICIENCY ANEMIA IN CHRONIC KIDNEY DISEASE",
+    "category": "phosphate binder / iron replacement"
+  },
+  "PRIXANERVE 30 S.L.TABS": {
+    "search_name": "PRIXANERVE 30 S.L.TABS",
+    "name": "PRIXANERVE 30 S.L.TABS",
+    "price": "105L.E",
+    "information": "Active ingredient:B12 1000 mcg + Folic acid 800 mcg + Biotin 25 mcg + B6 5mg",
+    "category": "multivitamin"
+  },
+  "SELEXIVERAL 400MCG 60 TABS": {
+    "search_name": "SELEXIVERAL 400MCG 60 TABS",
+    "name": "SELEXIVERAL 400MCG 60 TABS",
+    "price": "19370L.E",
+    "information": "SELEXIPAG 400 MCG FILM-COATED TABLETS (60 TABS) – ORAL PROSTACYCLIN RECEPTOR AGONIST FOR LONG-TERM TREATMENT OF PULMONARY ARTERIAL HYPERTENSION (PAH) IN ADULTS",
+    "category": "term treatment of pulmonary arterial hypertension (pah)"
+  },
+  "ZINCAIVY 100 ML SYRUP": {
+    "search_name": "ZINCAIVY 100 ML SYRUP",
+    "name": "ZINCAIVY 100 ML SYRUP",
+    "price": "60L.E",
+    "information": "Active ingredient in 5 ml:ivy leaf 35 mg + N - acetyl L- cycteine 50 mg + zinc oxide 3.75 mg",
+    "category": "cough product"
   }
 }

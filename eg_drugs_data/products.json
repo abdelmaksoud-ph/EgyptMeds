@@ -12493,7 +12493,7 @@
   },
   "BRONCHODREAM 120 ML SYRUP": {
     "name": "BRONCHODREAM 120 ML SYRUP",
-    "price": "55L.E"
+    "price": "60L.E"
   },
   "BRONCHOFREE 20 CAPS.": {
     "name": "BRONCHOFREE 20 CAPS.",
@@ -36909,7 +36909,7 @@
   },
   "GH-LASE 100 ML SYRUP": {
     "name": "GH-LASE 100 ML SYRUP",
-    "price": "60L.E"
+    "price": "65L.E"
   },
   "GHAYA WHITENING CREAM 50 GM": {
     "name": "GHAYA WHITENING CREAM 50 GM",
@@ -61885,7 +61885,7 @@
   },
   "NODY ORAX MOUTH SPRAY 60 ML": {
     "name": "NODY ORAX MOUTH SPRAY 60 ML",
-    "price": "50L.E"
+    "price": "60L.E"
   },
   "NODYACNE GEL 50 GM": {
     "name": "NODYACNE GEL 50 GM",
@@ -101645,7 +101645,7 @@
   },
   "9999999999": {
     "name": "9999999999",
-    "price": "7.5L.E"
+    "price": "18L.E"
   },
   "AMYLOFORT 3000U.CEIP 120ML SYRUP": {
     "name": "AMYLOFORT 3000U.CEIP 120ML SYRUP",
@@ -101793,18 +101793,42 @@
   },
   "MEDEXAFLAM 15MG 30 TABS.": {
     "name": "MEDEXAFLAM 15MG 30 TABS.",
-    "price": "54"
+    "price": "54L.E"
   },
   "NAWRAS HAIR SHAMPOO 200 ML": {
     "name": "NAWRAS HAIR SHAMPOO 200 ML",
-    "price": "175"
+    "price": "175L.E"
   },
   "REPARIL 40 MG 40 E.C. TABS.": {
     "name": "REPARIL 40 MG 40 E.C. TABS.",
-    "price": "144"
+    "price": "144L.E"
   },
   "VAXATO 10 MG 20 TABS.": {
     "name": "VAXATO 10 MG 20 TABS.",
-    "price": "340"
+    "price": "340L.E"
+  },
+  "AMYLOLYTIC 120ML SYRUP": {
+    "name": "AMYLOLYTIC 120ML SYRUP",
+    "price": "65"
+  },
+  "BRAINOVA 120ML SYRUP": {
+    "name": "BRAINOVA 120ML SYRUP",
+    "price": "165"
+  },
+  "CITROFLORIN 1GM 30 TABS": {
+    "name": "CITROFLORIN 1GM 30 TABS",
+    "price": "783"
+  },
+  "PRIXANERVE 30 S.L.TABS": {
+    "name": "PRIXANERVE 30 S.L.TABS",
+    "price": "105"
+  },
+  "SELEXIVERAL 400MCG 60 TABS": {
+    "name": "SELEXIVERAL 400MCG 60 TABS",
+    "price": "19370"
+  },
+  "ZINCAIVY 100 ML SYRUP": {
+    "name": "ZINCAIVY 100 ML SYRUP",
+    "price": "60"
   }
 }

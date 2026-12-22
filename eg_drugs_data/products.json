@@ -90725,7 +90725,7 @@
   },
   "TRESOLYSE 120 ML SYRUP": {
     "name": "TRESOLYSE 120 ML SYRUP",
-    "price": "88L.E"
+    "price": ""
   },
   "TRESS FOLLICLE BOOSTER LOTION 60 ML": {
     "name": "TRESS FOLLICLE BOOSTER LOTION 60 ML",
@@ -101229,7 +101229,7 @@
   },
   "DELOITTE FIX 15 CAPS.": {
     "name": "DELOITTE FIX 15 CAPS.",
-    "price": "210L.E"
+    "price": "180L.E"
   },
   "LIFEFOVEX 30 CAPS": {
     "name": "LIFEFOVEX 30 CAPS",
@@ -101830,5 +101830,29 @@
   "ZINCAIVY 100 ML SYRUP": {
     "name": "ZINCAIVY 100 ML SYRUP",
     "price": "60L.E"
+  },
+  "QUICKRELEVIA 120ML SPRAY": {
+    "name": "QUICKRELEVIA 120ML SPRAY",
+    "price": "460"
+  },
+  "QUICKRELEVIA 225ML FACIAL CLEANSER": {
+    "name": "QUICKRELEVIA 225ML FACIAL CLEANSER",
+    "price": "230"
+  },
+  "QUICKRELEVIA 60GM CREAM": {
+    "name": "QUICKRELEVIA 60GM CREAM",
+    "price": "190"
+  },
+  "QUICKRELEVIA 60GM GEL": {
+    "name": "QUICKRELEVIA 60GM GEL",
+    "price": "180"
+  },
+  "QUICKRELEVIA 60GM WHITENING CREAM": {
+    "name": "QUICKRELEVIA 60GM WHITENING CREAM",
+    "price": "215"
+  },
+  "TRESOLYSE SYRUP 120 ML": {
+    "name": "TRESOLYSE SYRUP 120 ML",
+    "price": "97"
   }
 }

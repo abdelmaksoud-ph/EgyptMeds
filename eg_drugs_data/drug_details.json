@@ -158803,10 +158803,10 @@
   },
   "TRESOLYSE 120 ML SYRUP": {
     "search_name": "TRESOLYSE 120 ML SYRUP",
-    "name": "TRESOLYSE 120 ML SYRUP",
-    "price": "88L.E",
-    "information": "Multivitamin & Appetizer",
-    "category": "multivitamin & appetizer"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "TRESS FOLLICLE BOOSTER LOTION 60 ML": {
     "search_name": "TRESS FOLLICLE BOOSTER LOTION 60 ML",
@@ -177151,7 +177151,7 @@
   "DELOITTE FIX 15 CAPS.": {
     "search_name": "DELOITTE FIX 15 CAPS.",
     "name": "DELOITTE FIX 15 CAPS.",
-    "price": "210L.E",
+    "price": "180L.E",
     "information": "Anti-inflammatory Anti-edematous Enzymes",
     "category": "anti-inflammatory anti-edematous enzymes"
   },
@@ -178204,5 +178204,47 @@
     "price": "60L.E",
     "information": "Active ingredient in 5 ml:ivy leaf 35 mg + N - acetyl L- cycteine 50 mg + zinc oxide 3.75 mg",
     "category": "cough product"
+  },
+  "QUICKRELEVIA 120ML SPRAY": {
+    "search_name": "QUICKRELEVIA 120ML SPRAY",
+    "name": "QUICKRELEVIA 120ML SPRAY",
+    "price": "460L.E",
+    "information": "An advanced anti-hair loss spray enriched with Procapil, Redensyl, Capixyl, and natural botanical extracts. Helps reduce hair loss, support healthy hair growth, strengthen hair strands, and improve hair density and thickness for fuller, healthier-looking hair.",
+    "category": "anti-hair loss spray"
+  },
+  "QUICKRELEVIA 225ML FACIAL CLEANSER": {
+    "search_name": "QUICKRELEVIA 225ML FACIAL CLEANSER",
+    "name": "QUICKRELEVIA 225ML FACIAL CLEANSER",
+    "price": "230L.E",
+    "information": "A purifying facial cleanser gel for oily and acne-prone skin. Helps remove impurities, control excess sebum, unclog pores, and gently exfoliate while soothing and hydrating the skin, leaving it clean, fresh, and balanced.",
+    "category": "facial cleanser"
+  },
+  "QUICKRELEVIA 60GM CREAM": {
+    "search_name": "QUICKRELEVIA 60GM CREAM",
+    "name": "QUICKRELEVIA 60GM CREAM",
+    "price": "190L.E",
+    "information": "A soothing and restorative cream enriched with natural extracts and moisturizing ingredients. Helps calm irritated skin, reduce dryness and redness, support natural skin repair, and restore the skin’s protective barrier.",
+    "category": "skin repair cream"
+  },
+  "QUICKRELEVIA 60GM GEL": {
+    "search_name": "QUICKRELEVIA 60GM GEL",
+    "name": "QUICKRELEVIA 60GM GEL",
+    "price": "180L.E",
+    "information": "A multi-action gel for oily and acne-prone skin. Helps control excess sebum, unclog pores, reduce blemishes, blackheads, and post-acne marks while soothing and hydrating the skin for a clearer, smoother, and healthier appearance.",
+    "category": "acne gel"
+  },
+  "QUICKRELEVIA 60GM WHITENING CREAM": {
+    "search_name": "QUICKRELEVIA 60GM WHITENING CREAM",
+    "name": "QUICKRELEVIA 60GM WHITENING CREAM",
+    "price": "215L.E",
+    "information": "An advanced skin-brightening cream that helps reduce the appearance of dark spots, hyperpigmentation, and uneven skin tone. Enriched with brightening agents, antioxidants, and moisturizing ingredients to promote a brighter, smoother, more radiant, and even-looking complexion.",
+    "category": "whitening cream"
+  },
+  "TRESOLYSE SYRUP 120 ML": {
+    "search_name": "TRESOLYSE SYRUP 120 ML",
+    "name": "TRESOLYSE SYRUP 120 ML",
+    "price": "97L.E",
+    "information": "Multivitamin & Appetizer",
+    "category": "multivitamin & appetizer"
   }
 }

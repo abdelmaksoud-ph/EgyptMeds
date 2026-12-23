@@ -59785,7 +59785,7 @@
   },
   "NAVIGOMINA 60ML SPRAY": {
     "name": "NAVIGOMINA 60ML SPRAY",
-    "price": "150L.E"
+    "price": "185L.E"
   },
   "NAVILIPO EYE DROPS 10 ML": {
     "name": "NAVILIPO EYE DROPS 10 ML",
@@ -91581,7 +91581,7 @@
   },
   "TRYPSIZYME 20 TABS": {
     "name": "TRYPSIZYME 20 TABS",
-    "price": "145L.E"
+    "price": "190L.E"
   },
   "TRYPSOFAST ORIGINAL 20 TABS": {
     "name": "TRYPSOFAST ORIGINAL 20 TABS",
@@ -94105,7 +94105,7 @@
   },
   "VASTLASE 90ML SYRUP": {
     "name": "VASTLASE 90ML SYRUP",
-    "price": "85L.E"
+    "price": "95L.E"
   },
   "VASTODIPINE 5/10 MG 30 F.C. TABS. (N/A)": {
     "name": "VASTODIPINE 5/10 MG 30 F.C. TABS. (N/A)",
@@ -101833,26 +101833,46 @@
   },
   "QUICKRELEVIA 120ML SPRAY": {
     "name": "QUICKRELEVIA 120ML SPRAY",
-    "price": "460"
+    "price": "460L.E"
   },
   "QUICKRELEVIA 225ML FACIAL CLEANSER": {
     "name": "QUICKRELEVIA 225ML FACIAL CLEANSER",
-    "price": "230"
+    "price": "230L.E"
   },
   "QUICKRELEVIA 60GM CREAM": {
     "name": "QUICKRELEVIA 60GM CREAM",
-    "price": "190"
+    "price": "190L.E"
   },
   "QUICKRELEVIA 60GM GEL": {
     "name": "QUICKRELEVIA 60GM GEL",
-    "price": "180"
+    "price": "180L.E"
   },
   "QUICKRELEVIA 60GM WHITENING CREAM": {
     "name": "QUICKRELEVIA 60GM WHITENING CREAM",
-    "price": "215"
+    "price": "215L.E"
   },
   "TRESOLYSE SYRUP 120 ML": {
     "name": "TRESOLYSE SYRUP 120 ML",
-    "price": "97"
+    "price": "97L.E"
+  },
+  "BELLEZA VITAPRO 180GM SACHETS": {
+    "name": "BELLEZA VITAPRO 180GM SACHETS",
+    "price": "290"
+  },
+  "BELLEZZA ALFA AMYLASE 120ML SYRUP": {
+    "name": "BELLEZZA ALFA AMYLASE 120ML SYRUP",
+    "price": "58"
+  },
+  "BELLEZZA IVY 120 ML SYRUP": {
+    "name": "BELLEZZA IVY 120 ML SYRUP",
+    "price": "69"
+  },
+  "BELLEZZA OMEGA 120ML SYRUP": {
+    "name": "BELLEZZA OMEGA 120ML SYRUP",
+    "price": "105"
+  },
+  "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS": {
+    "name": "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS",
+    "price": "90"
   }
 }

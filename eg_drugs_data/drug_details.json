@@ -104645,7 +104645,7 @@
   "NAVIGOMINA 60ML SPRAY": {
     "search_name": "NAVIGOMINA 60ML SPRAY",
     "name": "NAVIGOMINA 60ML SPRAY",
-    "price": "150L.E",
+    "price": "185L.E",
     "information": "Sea water Glycerin Panthenol Hyaluronic acid Allantoin Isopropyl Myristate Vit E",
     "category": "nasal spray"
   },
@@ -160302,7 +160302,7 @@
   "TRYPSIZYME 20 TABS": {
     "search_name": "TRYPSIZYME 20 TABS",
     "name": "TRYPSIZYME 20 TABS",
-    "price": "145L.E",
+    "price": "190L.E",
     "information": "Antiinflammatory and analgesic",
     "category": "anti inflammatory"
   },
@@ -164719,7 +164719,7 @@
   "VASTLASE 90ML SYRUP": {
     "search_name": "VASTLASE 90ML SYRUP",
     "name": "VASTLASE 90ML SYRUP",
-    "price": "85L.E",
+    "price": "95L.E",
     "information": "Alpha amylase 3000 U.CEIP",
     "category": "anti-inflammatory enzyme"
   },
@@ -178246,5 +178246,40 @@
     "price": "97L.E",
     "information": "Multivitamin & Appetizer",
     "category": "multivitamin & appetizer"
+  },
+  "BELLEZA VITAPRO 180GM SACHETS": {
+    "search_name": "BELLEZA VITAPRO 180GM SACHETS",
+    "name": "BELLEZA VITAPRO 180GM SACHETS",
+    "price": "290L.E",
+    "information": "Cocoa-flavored food supplement powder with whey protein, skimmed milk, iron, zinc, vitamin C and B vitamins. Helps supplement daily protein, vitamin and mineral intake as part of a balanced diet. Contains milk.",
+    "category": "multivitamin"
+  },
+  "BELLEZZA ALFA AMYLASE 120ML SYRUP": {
+    "search_name": "BELLEZZA ALFA AMYLASE 120ML SYRUP",
+    "name": "BELLEZZA ALFA AMYLASE 120ML SYRUP",
+    "price": "58L.E",
+    "information": "Bellezza Alpha Amylase Syrup 120 ml Orange-flavoured alpha-amylase enzyme syrup (200 U/ml) for children. Helps break down starch and supports digestion, easing bloating and indigestion.",
+    "category": "multivitamin"
+  },
+  "BELLEZZA IVY 120 ML SYRUP": {
+    "search_name": "BELLEZZA IVY 120 ML SYRUP",
+    "name": "BELLEZZA IVY 120 ML SYRUP",
+    "price": "69L.E",
+    "information": "Bellezza Ivy Syrup 120 ml Natural cough syrup with ivy leaf extract, thyme and liquorice, in strawberry and menthol flavours. Helps loosen mucus, soothe cough and support respiratory health. Suitable from 2 years of age.",
+    "category": "multivitamin"
+  },
+  "BELLEZZA OMEGA 120ML SYRUP": {
+    "search_name": "BELLEZZA OMEGA 120ML SYRUP",
+    "name": "BELLEZZA OMEGA 120ML SYRUP",
+    "price": "105L.E",
+    "information": "Bellezza Omega Syrup 120 ml Lemon-flavoured Omega-3 supplement for children with DHA, EPA, evening primrose oil and vitamin E. Supports brain development, focus and eye health.",
+    "category": "multivitamin"
+  },
+  "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS": {
+    "search_name": "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS",
+    "name": "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS",
+    "price": "90L.E",
+    "information": "Bellezza Vitamin D3 Oral Drops 30 ml Vitamin D3 (cholecalciferol) 200 IU per drop for infants and children. Supports strong bones and teeth, muscle strength and immunity.",
+    "category": "multivitamin"
   }
 }

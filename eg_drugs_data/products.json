@@ -28777,7 +28777,7 @@
   },
   "EPICOMB TOPICAL CREAM 15 GM": {
     "name": "EPICOMB TOPICAL CREAM 15 GM",
-    "price": "22L.E"
+    "price": "42L.E"
   },
   "EPICOMB TOPICAL OINT. 15 GM": {
     "name": "EPICOMB TOPICAL OINT. 15 GM",
@@ -101857,22 +101857,38 @@
   },
   "BELLEZA VITAPRO 180GM SACHETS": {
     "name": "BELLEZA VITAPRO 180GM SACHETS",
-    "price": "290"
+    "price": "290L.E"
   },
   "BELLEZZA ALFA AMYLASE 120ML SYRUP": {
     "name": "BELLEZZA ALFA AMYLASE 120ML SYRUP",
-    "price": "58"
+    "price": "58L.E"
   },
   "BELLEZZA IVY 120 ML SYRUP": {
     "name": "BELLEZZA IVY 120 ML SYRUP",
-    "price": "69"
+    "price": "69L.E"
   },
   "BELLEZZA OMEGA 120ML SYRUP": {
     "name": "BELLEZZA OMEGA 120ML SYRUP",
-    "price": "105"
+    "price": "105L.E"
   },
   "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS": {
     "name": "BELLEZZA VIT D3 30ML 200 I.U ORAL DROPS",
-    "price": "90"
+    "price": "90L.E"
+  },
+  "HIDROFEROL 5 CAPS": {
+    "name": "HIDROFEROL 5 CAPS",
+    "price": "277"
+  },
+  "MFS BOOST 180 CAPS": {
+    "name": "MFS BOOST 180 CAPS",
+    "price": "5400"
+  },
+  "OVA BOOST 120 CAPS": {
+    "name": "OVA BOOST 120 CAPS",
+    "price": "5400"
+  },
+  "WFS BOOST 180 CAPS": {
+    "name": "WFS BOOST 180 CAPS",
+    "price": "5400"
   }
 }

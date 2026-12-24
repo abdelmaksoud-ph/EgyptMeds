@@ -50374,7 +50374,7 @@
   "EPICOMB TOPICAL CREAM 15 GM": {
     "search_name": "EPICOMB TOPICAL CREAM 15 GM",
     "name": "EPICOMB TOPICAL CREAM 15 GM",
-    "price": "22L.E",
+    "price": "42L.E",
     "information": "about gramicidin^gramicidin is active against most of the gram positive bacteria and some gram negative bacteria. its use is limited to topical use only since systemic use may produce haemolysis.gramicidin produces its action by increasing the permeability of cell wall. while the permeability increases inorganic monovalent cations enter to the bacterial cell wall and destroy the ion gradient between the cytoplasm and the extra cellular environment.^special precautions while taking gramicidin^1.use caution while driving vehicle operating machine and other activities which requires clear vision. ^2.patients using contact lens ^indications for gramicidin^bacterial infections of eye",
     "category": "."
   },
@@ -178281,5 +178281,33 @@
     "price": "90L.E",
     "information": "Bellezza Vitamin D3 Oral Drops 30 ml Vitamin D3 (cholecalciferol) 200 IU per drop for infants and children. Supports strong bones and teeth, muscle strength and immunity.",
     "category": "multivitamin"
+  },
+  "HIDROFEROL 5 CAPS": {
+    "search_name": "HIDROFEROL 5 CAPS",
+    "name": "HIDROFEROL 5 CAPS",
+    "price": "277L.E",
+    "information": "dose : One or two capsule per month",
+    "category": "vitamin d deficiency treatment"
+  },
+  "MFS BOOST 180 CAPS": {
+    "search_name": "MFS BOOST 180 CAPS",
+    "name": "MFS BOOST 180 CAPS",
+    "price": "5400L.E",
+    "information": "Mele fertility supplement",
+    "category": "capsules"
+  },
+  "OVA BOOST 120 CAPS": {
+    "search_name": "OVA BOOST 120 CAPS",
+    "name": "OVA BOOST 120 CAPS",
+    "price": "5400L.E",
+    "information": "Ovulatory support supplement",
+    "category": "capsules"
+  },
+  "WFS BOOST 180 CAPS": {
+    "search_name": "WFS BOOST 180 CAPS",
+    "name": "WFS BOOST 180 CAPS",
+    "price": "5400L.E",
+    "information": "Women fertility supplement",
+    "category": "capsules"
   }
 }

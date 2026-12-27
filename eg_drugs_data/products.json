@@ -1917,7 +1917,7 @@
   },
   "ALBUMAC CREAM 75 GM": {
     "name": "ALBUMAC CREAM 75 GM",
-    "price": "199L.E"
+    "price": "220L.E"
   },
   "ALBUNORM 20% I.V.INFUSION": {
     "name": "ALBUNORM 20% I.V.INFUSION",
@@ -16177,7 +16177,7 @@
   },
   "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (10ML)": {
     "name": "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (10ML)",
-    "price": "1260L.E"
+    "price": "1495L.E"
   },
   "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (5ML)": {
     "name": "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (5ML)",
@@ -43089,7 +43089,7 @@
   },
   "INCERA 20 CAPSULE": {
     "name": "INCERA 20 CAPSULE",
-    "price": "94L.E"
+    "price": "100L.E"
   },
   "INCIALAN GEL 40 GM": {
     "name": "INCIALAN GEL 40 GM",
@@ -64553,7 +64553,7 @@
   },
   "ONAEM 100 MG 10 SACHETS": {
     "name": "ONAEM 100 MG 10 SACHETS",
-    "price": "120L.E"
+    "price": ""
   },
   "ONAJ HAIR CREAM 150 GM": {
     "name": "ONAJ HAIR CREAM 150 GM",
@@ -83469,7 +83469,7 @@
   },
   "SOLFENURIN 10 MG 20 F.C. TABS.": {
     "name": "SOLFENURIN 10 MG 20 F.C. TABS.",
-    "price": "62L.E"
+    "price": "84L.E"
   },
   "SOLIAN 200MG 30 SCORED TABLETS": {
     "name": "SOLIAN 200MG 30 SCORED TABLETS",
@@ -94533,7 +94533,7 @@
   },
   "VENO B 20 CAPSULES": {
     "name": "VENO B 20 CAPSULES",
-    "price": "170L.E"
+    "price": "210L.E"
   },
   "VENO-WEST 30 TAB.": {
     "name": "VENO-WEST 30 TAB.",
@@ -94613,11 +94613,11 @@
   },
   "VENTAL COMPOSITUM 200 DOSES SPRAY": {
     "name": "VENTAL COMPOSITUM 200 DOSES SPRAY",
-    "price": "80L.E"
+    "price": "94L.E"
   },
   "VENTAL INHALER 100 MCG/DOSE 200 DOSES": {
     "name": "VENTAL INHALER 100 MCG/DOSE 200 DOSES",
-    "price": "72L.E"
+    "price": "86L.E"
   },
   "VENTAMOR ACNE GEL 40 GM": {
     "name": "VENTAMOR ACNE GEL 40 GM",
@@ -101893,54 +101893,102 @@
   },
   "ARRYCARD 160 MG 30 TABS.": {
     "name": "ARRYCARD 160 MG 30 TABS.",
-    "price": "156"
+    "price": "156L.E"
   },
   "ARRYCARD 80 MG 30 TABS.": {
     "name": "ARRYCARD 80 MG 30 TABS.",
-    "price": "102"
+    "price": "102L.E"
   },
   "BLOOMIA 30 CAPS.": {
     "name": "BLOOMIA 30 CAPS.",
-    "price": "195"
+    "price": "195L.E"
   },
   "DENDRA 20 TABS.": {
     "name": "DENDRA 20 TABS.",
-    "price": "220"
+    "price": "220L.E"
   },
   "ENNERVITA COBALOFOLATE 30 F.C. TABS.": {
     "name": "ENNERVITA COBALOFOLATE 30 F.C. TABS.",
-    "price": "120"
+    "price": "120L.E"
   },
   "FERNILAR 0.5MG/ML SYRUP 120 ML": {
     "name": "FERNILAR 0.5MG/ML SYRUP 120 ML",
-    "price": "38"
+    "price": "38L.E"
   },
   "PANTOGAR 90 CAPS.": {
     "name": "PANTOGAR 90 CAPS.",
-    "price": "270"
+    "price": "270L.E"
   },
   "PAVOMAC GEL 30 GM": {
     "name": "PAVOMAC GEL 30 GM",
-    "price": "650"
+    "price": "650L.E"
   },
   "POLYFRESH 0.2% EYE DROPS 20 X 0.4 ML SDU": {
     "name": "POLYFRESH 0.2% EYE DROPS 20 X 0.4 ML SDU",
-    "price": "180"
+    "price": "180L.E"
   },
   "POLYFRESH 0.2% EYE DROPS 30 X 0.4 ML SDU (N/A)": {
     "name": "POLYFRESH 0.2% EYE DROPS 30 X 0.4 ML SDU (N/A)",
-    "price": "50"
+    "price": "50L.E"
   },
   "ROVAL 30 CAPS.": {
     "name": "ROVAL 30 CAPS.",
-    "price": "165"
+    "price": "165L.E"
   },
   "TAMSULIN PLUS 6/0.4MG 30 MR TABS.": {
     "name": "TAMSULIN PLUS 6/0.4MG 30 MR TABS.",
-    "price": "222"
+    "price": "222L.E"
   },
   "XARA SLIM 20 F.C.TABS.": {
     "name": "XARA SLIM 20 F.C.TABS.",
+    "price": "200L.E"
+  },
+  "ANGIODIVAR 60GM CREAM": {
+    "name": "ANGIODIVAR 60GM CREAM",
+    "price": "390"
+  },
+  "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE": {
+    "name": "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE",
+    "price": "6900"
+  },
+  "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL": {
+    "name": "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL",
+    "price": "249"
+  },
+  "EGYMED ORSOWELL 60ML ORAL DROPS": {
+    "name": "EGYMED ORSOWELL 60ML ORAL DROPS",
+    "price": "240"
+  },
+  "EGYNANO 150ML MOUTH WASH": {
+    "name": "EGYNANO 150ML MOUTH WASH",
+    "price": "485"
+  },
+  "ENNERVITA MOMMY MILK 30 F.C. TABS.": {
+    "name": "ENNERVITA MOMMY MILK 30 F.C. TABS.",
+    "price": "0"
+  },
+  "ENNERVITA PRENATAL 30 F.C. TABS.": {
+    "name": "ENNERVITA PRENATAL 30 F.C. TABS.",
     "price": "200"
+  },
+  "KAFACETYL C 10 SACHETS": {
+    "name": "KAFACETYL C 10 SACHETS",
+    "price": "99"
+  },
+  "ONAEM 100MG 10 SACHETS": {
+    "name": "ONAEM 100MG 10 SACHETS",
+    "price": "140"
+  },
+  "SILVECTO 30ML NASAL DROPS": {
+    "name": "SILVECTO 30ML NASAL DROPS",
+    "price": "280"
+  },
+  "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL": {
+    "name": "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL",
+    "price": "75"
+  },
+  "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL": {
+    "name": "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL",
+    "price": "106"
   }
 }

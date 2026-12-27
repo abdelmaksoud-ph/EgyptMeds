@@ -3390,7 +3390,7 @@
   "ALBUMAC CREAM 75 GM": {
     "search_name": "ALBUMAC CREAM 75 GM",
     "name": "ALBUMAC CREAM 75 GM",
-    "price": "199L.E",
+    "price": "220L.E",
     "information": "Micronized Liposomal Technology (MLT) for ideal results^Ideal for all age categories^Restoring homogenous skin tone^Working on new & pre-existing melanin^Ideal daily sun protection SPF 35^Ideal intense all day skin hydration for smooth skin^Powerful anti-aging effect for sustainable results^Noticeable reduction in wrinkles appearance with LMW Hyaluronic Acid^Faster stimulation of collagen production by providing Collagen Building Amino Peptide^Powerful antioxidant with stable Ascorbic acid & Vit. E",
     "category": "skin care.whitening"
   },
@@ -28324,7 +28324,7 @@
   "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (10ML)": {
     "search_name": "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (10ML)",
     "name": "CEREBROLYSIN 215.2MG/ML I.M./I.V. 5 AMPS (10ML)",
-    "price": "1260L.E",
+    "price": "1495L.E",
     "information": "Cerebrolysin a peptide preparation produced from purified pig brain proteins may have positive effects on cognitive function in older patients with vascular dementia (VaD) according to a new meta-analysis.^Cerebrolysin is a mixture of 80% low-molecular-weight peptides and 20% free amino acids. Various studies have shown that the agent s multiple effects include promotion of neuroprotection neuroplasticity and neurogenesis. It is approved in many countries for treatment of Alzheimer s disease (AD) stroke and/or traumatic brain injury although not in the United States. A Cochrane review of Cerebrolysin for stroke published in 2010 concluded there was not enough evidence to evaluate its use in stroke and a review of its use in AD is underway the authors note.",
     "category": "cerebral circulatory inhancer"
   },
@@ -75413,7 +75413,7 @@
   "INCERA 20 CAPSULE": {
     "search_name": "INCERA 20 CAPSULE",
     "name": "INCERA 20 CAPSULE",
-    "price": "94L.E",
+    "price": "100L.E",
     "information": "Methyl Cobalamin 1000 mcg + 5-Methyl Tetrahydrofolate 800 mcg + Vit B6 25 mg",
     "category": "vit b complex"
   },
@@ -112988,9 +112988,9 @@
   },
   "ONAEM 100 MG 10 SACHETS": {
     "search_name": "ONAEM 100 MG 10 SACHETS",
-    "name": "ONAEM 100 MG 10 SACHETS",
-    "price": "120L.E",
-    "information": "iron supplement",
+    "name": "",
+    "price": "",
+    "information": "",
     "category": ""
   },
   "ONAJ HAIR CREAM 150 GM": {
@@ -146092,7 +146092,7 @@
   "SOLFENURIN 10 MG 20 F.C. TABS.": {
     "search_name": "SOLFENURIN 10 MG 20 F.C. TABS.",
     "name": "SOLFENURIN 10 MG 20 F.C. TABS.",
-    "price": "62L.E",
+    "price": "84L.E",
     "information": "indication for the treatment of overactive bladder with symptoms of urge urinary incontinence urgency and urinary frequency.^mechanism of action solifenacin is a competitive muscarinic acetylcholine receptor antagonist. the binding of acetylcholine to these receptors particularly the m3 receptor subtype plays a critical role in the contraction of smooth muscle. by preventing the binding of acetylcholine to these receptors solifenacin reduces smooth muscle tone in the bladder allowing the bladder to retain larger volumes of urine and reducing the number of incontinence episodes.",
     "category": "urinary incontinence.antispasmodics.muscarinic antagonists"
   },
@@ -165468,7 +165468,7 @@
   "VENO B 20 CAPSULES": {
     "search_name": "VENO B 20 CAPSULES",
     "name": "VENO B 20 CAPSULES",
-    "price": "170L.E",
+    "price": "210L.E",
     "information": "Vascular protecting agent",
     "category": "vascular-protecting agent"
   },
@@ -165608,14 +165608,14 @@
   "VENTAL COMPOSITUM 200 DOSES SPRAY": {
     "search_name": "VENTAL COMPOSITUM 200 DOSES SPRAY",
     "name": "VENTAL COMPOSITUM 200 DOSES SPRAY",
-    "price": "80L.E",
+    "price": "94L.E",
     "information": "bronchodilator.glucocorticoid steroid and short-acting b2 agonist",
     "category": ""
   },
   "VENTAL INHALER 100 MCG/DOSE 200 DOSES": {
     "search_name": "VENTAL INHALER 100 MCG/DOSE 200 DOSES",
     "name": "VENTAL INHALER 100 MCG/DOSE 200 DOSES",
-    "price": "72L.E",
+    "price": "86L.E",
     "information": "about salbutamol^beta2-adrenergic agonist phenethylamine derivative bronchodilator(antiasthma) uterine relaxant.^mechanism of action of salbutamol^salbutamol is a short acting ?2 receptor agonist. it selectively stimulates ?2 receptors present in airway uterus and vascular smooth muscles. it directly relaxes the airway smooth muscles and produces bronchodilation. stimulation of ?2 receptors activates gs adenylyl-cyclase -cyclic amp path way and produces reduction in smooth muscle tone. ?2 receptor agonists also increases the conductance of large ca2 + sensitive k + channels in airway smooth muscles and leads to membrane hyperpolarisation and relaxation of smooth muscles. ^?2 receptor agonists also suppress the release of leukotrienes and histamine from the mast cells in the lung tissue and enhance mucociliary function and decrease micro vascular permeability and also inhibits phospholipase a2 which produces inhibition of prostaglandins production.",
     "category": "bronchodilator"
   },
@@ -178293,21 +178293,21 @@
     "search_name": "MFS BOOST 180 CAPS",
     "name": "MFS BOOST 180 CAPS",
     "price": "5400L.E",
-    "information": "Mele fertility supplement",
+    "information": "Mele fertility supplement Available at Elezaby",
     "category": "capsules"
   },
   "OVA BOOST 120 CAPS": {
     "search_name": "OVA BOOST 120 CAPS",
     "name": "OVA BOOST 120 CAPS",
     "price": "5400L.E",
-    "information": "Ovulatory support supplement",
+    "information": "Ovulatory support supplement Available at Elezaby",
     "category": "capsules"
   },
   "WFS BOOST 180 CAPS": {
     "search_name": "WFS BOOST 180 CAPS",
     "name": "WFS BOOST 180 CAPS",
     "price": "5400L.E",
-    "information": "Women fertility supplement",
+    "information": "Women fertility supplement Available at Elezaby",
     "category": "capsules"
   },
   "ARRYCARD 160 MG 30 TABS.": {
@@ -178400,5 +178400,89 @@
     "price": "200L.E",
     "information": "Supports weight management. Ingredients:- Gymnema Sylvestre 200 mg + Garcinia Cambogia Extract 50 mg + Chitosan 1000 mg + Vitamin C 25 mg",
     "category": "weight loss"
+  },
+  "ANGIODIVAR 60GM CREAM": {
+    "search_name": "ANGIODIVAR 60GM CREAM",
+    "name": "ANGIODIVAR 60GM CREAM",
+    "price": "390L.E",
+    "information": "Anti inflammatory anti swelling for trauma ,contiusion , varicose related symptoms and diabetic foot",
+    "category": "moisturizing massage cream"
+  },
+  "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE": {
+    "search_name": "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE",
+    "name": "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE",
+    "price": "6900L.E",
+    "information": "Cingal® (hyaluronic acid and triamcinolone hexacetonide) is indicated for the treatment of pain in osteoarthritis (OA) of the knee in patients who have failed to respond adequately to conservative non-pharmacologic therapy and to simple analgesics (e.g., acetaminophen). Cingal® includes an ancillary steroid to provide additional short-term pain relief.",
+    "category": "analgesic anti-inflammatory.tissue lubricant"
+  },
+  "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL": {
+    "search_name": "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL",
+    "name": "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL",
+    "price": "249L.E",
+    "information": "COLISTIMETHATE SODIUM IS AN ANTIBIOTIC. IT BELONGS TO A GROUP OF ANTIBIOTICS THAT ARE CALLED POLYMYXINS. COLOMYCIN IS GIVEN BY INJECTION TO TREAT SOME TYPES OF SERIOUS INFECTIONS CAUSED BY CERTAIN BACTERIA. COLOMYCIN IS USED WHEN OTHER ANTIBIOTICS ARE NOT SUITABLE. COLOMYCIN IS GIVEN AS AN INHALATION TO TREAT CHRONIC CHEST INFECTIONS IN PATIENTS WITH CYSTIC FIBROSIS. THE USUAL DAILY DOSE IN ADULTS IS 9 MILLION UNITS, DIVIDED INTO TWO OR THREE DOSES. 1 MILLION UNIT VIAL: 2ML STERILE WATER / SALINE 2 MILLION UNIT VIAL: 4ML STERILE WATER / SALINE",
+    "category": "polymyxin antibiotic"
+  },
+  "EGYMED ORSOWELL 60ML ORAL DROPS": {
+    "search_name": "EGYMED ORSOWELL 60ML ORAL DROPS",
+    "name": "EGYMED ORSOWELL 60ML ORAL DROPS",
+    "price": "240L.E",
+    "information": "Soothing spray for sore throat & pharyngitis",
+    "category": "soothing spray"
+  },
+  "EGYNANO 150ML MOUTH WASH": {
+    "search_name": "EGYNANO 150ML MOUTH WASH",
+    "name": "EGYNANO 150ML MOUTH WASH",
+    "price": "485L.E",
+    "information": "For gingivitis, peritonitis ,mucositis ,helatosis and oral cavity disorders",
+    "category": "fresh mouth wash"
+  },
+  "ENNERVITA MOMMY MILK 30 F.C. TABS.": {
+    "search_name": "ENNERVITA MOMMY MILK 30 F.C. TABS.",
+    "name": "ENNERVITA MOMMY MILK 30 F.C. TABS.",
+    "price": "0L.E",
+    "information": "Breastfeeding Support Dosage · 1–2 tablets daily with meals",
+    "category": "lactagauge"
+  },
+  "ENNERVITA PRENATAL 30 F.C. TABS.": {
+    "search_name": "ENNERVITA PRENATAL 30 F.C. TABS.",
+    "name": "ENNERVITA PRENATAL 30 F.C. TABS.",
+    "price": "200L.E",
+    "information": "Pregnancy Support Formula Dosage · 1 tablet daily, or as directed by your obstetrician",
+    "category": "multivitamin"
+  },
+  "KAFACETYL C 10 SACHETS": {
+    "search_name": "KAFACETYL C 10 SACHETS",
+    "name": "KAFACETYL C 10 SACHETS",
+    "price": "99L.E",
+    "information": "Kafacetyl C is an orange-flavored dietary supplement that combines N-Acetyl L-Cysteine (NAC, 300 mg) and vitamin C (250 mg) to support respiratory health by thinning mucus and providing antioxidant protection.",
+    "category": "mucolytic & antioxidant"
+  },
+  "ONAEM 100MG 10 SACHETS": {
+    "search_name": "ONAEM 100MG 10 SACHETS",
+    "name": "ONAEM 100MG 10 SACHETS",
+    "price": "140L.E",
+    "information": "iron supplement",
+    "category": ""
+  },
+  "SILVECTO 30ML NASAL DROPS": {
+    "search_name": "SILVECTO 30ML NASAL DROPS",
+    "name": "SILVECTO 30ML NASAL DROPS",
+    "price": "280L.E",
+    "information": "Nasal spray for congestion , moisturising and allergies",
+    "category": "soothing &moisturising spray"
+  },
+  "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL": {
+    "search_name": "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL",
+    "name": "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL",
+    "price": "75L.E",
+    "information": "(Indications) : ^This medication is an antiviral agent prescribed for herpes simplex genital herpes herpes zoster and chickenpox. It slows down the growth and spread of the herpes virus. Acyclovir is also sometimes used to treat eczema herpeticum herpes infections of the skin eyes nose and mouth in patients with human immunodeficiency virus (HIV) . ^^ (Dosage) : ^Acute Treatment of Herpes Zoster: 800 mg every 4 hours orally 5 times daily for 7 to 10 days. ^Genital Herpes: Treatment of Initial Genital Herpes: 200 mg every 4 hours 5 times daily for 10 days. ^Chronic Suppressive Therapy for Recurrent Disease: 400 mg 2 times daily for up to 12 months followed by re-evaluation. ^Treatment of Chickenpox: Children (2 years of age and older): 20 mg/kg per dose orally 4 times daily (80 mg/kg/day) for 5 days. ^Adults and Children over 40 kg: 800 mg 4 times daily for 5 days.",
+    "category": "anti-viral.nucleoside"
+  },
+  "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL": {
+    "search_name": "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL",
+    "name": "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL",
+    "price": "106L.E",
+    "information": "(Indications) : ^This medication is an antiviral agent prescribed for herpes simplex genital herpes herpes zoster and chickenpox. It slows down the growth and spread of the herpes virus. Acyclovir is also sometimes used to treat eczema herpeticum herpes infections of the skin eyes nose and mouth in patients with human immunodeficiency virus (HIV) . ^^ (Dosage) : ^Acute Treatment of Herpes Zoster: 800 mg every 4 hours orally 5 times daily for 7 to 10 days. ^Genital Herpes: Treatment of Initial Genital Herpes: 200 mg every 4 hours 5 times daily for 10 days. ^Chronic Suppressive Therapy for Recurrent Disease: 400 mg 2 times daily for up to 12 months followed by re-evaluation. ^Treatment of Chickenpox: Children (2 years of age and older): 20 mg/kg per dose orally 4 times daily (80 mg/kg/day) for 5 days. ^Adults and Children over 40 kg: 800 mg 4 times daily for 5 days.",
+    "category": "anti-viral.nucleoside"
   }
 }

@@ -5005,7 +5005,7 @@
   },
   "ANOVCA TOOTH GEL 30 GM": {
     "name": "ANOVCA TOOTH GEL 30 GM",
-    "price": "59L.E"
+    "price": "69L.E"
   },
   "ANOXICAM 20 MG 10 SUPP.": {
     "name": "ANOXICAM 20 MG 10 SUPP.",
@@ -20353,7 +20353,7 @@
   },
   "COVERAM 10/10MG 15 TAB.": {
     "name": "COVERAM 10/10MG 15 TAB.",
-    "price": "188L.E"
+    "price": ""
   },
   "COVERAM 10/5MG 15 TABS.": {
     "name": "COVERAM 10/5MG 15 TABS.",
@@ -20373,7 +20373,7 @@
   },
   "COVERSYL 10 MG 30 F.C. TABS.": {
     "name": "COVERSYL 10 MG 30 F.C. TABS.",
-    "price": "143L.E"
+    "price": "128.5L.E"
   },
   "COVERSYL 5MG 15 F.C. TAB.": {
     "name": "COVERSYL 5MG 15 F.C. TAB.",
@@ -62501,7 +62501,7 @@
   },
   "NOVADOVA PRAND 70 ML SPRAY": {
     "name": "NOVADOVA PRAND 70 ML SPRAY",
-    "price": "88L.E"
+    "price": "108L.E"
   },
   "NOVAGRIK 10 SACHETS": {
     "name": "NOVAGRIK 10 SACHETS",
@@ -62749,7 +62749,7 @@
   },
   "NOXILORN 8 MG 30 F.C.TAB": {
     "name": "NOXILORN 8 MG 30 F.C.TAB",
-    "price": "27L.E"
+    "price": "72L.E"
   },
   "NOXY LIFE 20 CAPSULES": {
     "name": "NOXY LIFE 20 CAPSULES",
@@ -63885,7 +63885,7 @@
   },
   "OLIZONE BALM 30 ML": {
     "name": "OLIZONE BALM 30 ML",
-    "price": "80L.E"
+    "price": "90L.E"
   },
   "OLIZONE BALM 50 ML": {
     "name": "OLIZONE BALM 50 ML",
@@ -64137,7 +64137,7 @@
   },
   "OMEGA JO 30 CAPS": {
     "name": "OMEGA JO 30 CAPS",
-    "price": "290L.E"
+    "price": "295L.E"
   },
   "OMEGA JO 60 CAPS": {
     "name": "OMEGA JO 60 CAPS",
@@ -64537,11 +64537,11 @@
   },
   "OMTHYMOSE 120 ML SYRUP": {
     "name": "OMTHYMOSE 120 ML SYRUP",
-    "price": "120L.E"
+    "price": "165L.E"
   },
   "ON TARGET CREAM 50 GM": {
     "name": "ON TARGET CREAM 50 GM",
-    "price": "150L.E"
+    "price": "175L.E"
   },
   "ON TARGET SLIM 30 CAPS": {
     "name": "ON TARGET SLIM 30 CAPS",
@@ -65397,7 +65397,7 @@
   },
   "OREX ORAL SPRAY 60 ML": {
     "name": "OREX ORAL SPRAY 60 ML",
-    "price": "79.5L.E"
+    "price": "85L.E"
   },
   "OREX TOOTHPASTE GEL 50 GM": {
     "name": "OREX TOOTHPASTE GEL 50 GM",
@@ -65437,7 +65437,7 @@
   },
   "ORGALIGHT CREAM 50 GM": {
     "name": "ORGALIGHT CREAM 50 GM",
-    "price": "60L.E"
+    "price": "135L.E"
   },
   "ORGALIGHT EXTRA CREAM 60 GM": {
     "name": "ORGALIGHT EXTRA CREAM 60 GM",
@@ -65445,7 +65445,7 @@
   },
   "ORGALIGHT PLUS CREAM 50 GM": {
     "name": "ORGALIGHT PLUS CREAM 50 GM",
-    "price": "90L.E"
+    "price": "180L.E"
   },
   "ORGALIGHT SOAP 100 GM": {
     "name": "ORGALIGHT SOAP 100 GM",
@@ -66253,7 +66253,7 @@
   },
   "OTRIBABY NASAL ASPIRATOR": {
     "name": "OTRIBABY NASAL ASPIRATOR",
-    "price": "125L.E"
+    "price": "320L.E"
   },
   "OTRINATURAL PLUS ALOE VERA NASAL SPRAY 50 ML": {
     "name": "OTRINATURAL PLUS ALOE VERA NASAL SPRAY 50 ML",
@@ -88041,11 +88041,11 @@
   },
   "TEARS GUARD 0.3% EYE DROPS 15 ML": {
     "name": "TEARS GUARD 0.3% EYE DROPS 15 ML",
-    "price": "39L.E"
+    "price": "45L.E"
   },
   "TEARS GUARD 0.3% EYE DROPS 20 X 0.4 ML SDU": {
     "name": "TEARS GUARD 0.3% EYE DROPS 20 X 0.4 ML SDU",
-    "price": "30L.E"
+    "price": "35L.E"
   },
   "TEARS NATURALE EYE DROPS 15 ML": {
     "name": "TEARS NATURALE EYE DROPS 15 ML",
@@ -89721,7 +89721,7 @@
   },
   "TOLANA CARNITINE 1500 MG 20 TABS": {
     "name": "TOLANA CARNITINE 1500 MG 20 TABS",
-    "price": "280L.E"
+    "price": "300L.E"
   },
   "TOLANA-JOINT 10 SACHETS": {
     "name": "TOLANA-JOINT 10 SACHETS",
@@ -101945,50 +101945,70 @@
   },
   "ANGIODIVAR 60GM CREAM": {
     "name": "ANGIODIVAR 60GM CREAM",
-    "price": "390"
+    "price": "390L.E"
   },
   "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE": {
     "name": "CINGAL 88/18MG INTRA-ARTICULAR INJ 4ML PREFILLED SYRINGE",
-    "price": "6900"
+    "price": "6900L.E"
   },
   "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL": {
     "name": "COLOMYSUNNY 1 M.I.U. PD FOR INJ./INF./INH. 1 VIAL",
-    "price": "249"
+    "price": "249L.E"
   },
   "EGYMED ORSOWELL 60ML ORAL DROPS": {
     "name": "EGYMED ORSOWELL 60ML ORAL DROPS",
-    "price": "240"
+    "price": "240L.E"
   },
   "EGYNANO 150ML MOUTH WASH": {
     "name": "EGYNANO 150ML MOUTH WASH",
-    "price": "485"
+    "price": "485L.E"
   },
   "ENNERVITA MOMMY MILK 30 F.C. TABS.": {
     "name": "ENNERVITA MOMMY MILK 30 F.C. TABS.",
-    "price": "0"
+    "price": "0L.E"
   },
   "ENNERVITA PRENATAL 30 F.C. TABS.": {
     "name": "ENNERVITA PRENATAL 30 F.C. TABS.",
-    "price": "200"
+    "price": "200L.E"
   },
   "KAFACETYL C 10 SACHETS": {
     "name": "KAFACETYL C 10 SACHETS",
-    "price": "99"
+    "price": "99L.E"
   },
   "ONAEM 100MG 10 SACHETS": {
     "name": "ONAEM 100MG 10 SACHETS",
-    "price": "140"
+    "price": "140L.E"
   },
   "SILVECTO 30ML NASAL DROPS": {
     "name": "SILVECTO 30ML NASAL DROPS",
-    "price": "280"
+    "price": "280L.E"
   },
   "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL": {
     "name": "ZOVICLOSUNNY 250 MG / 10 ML I.V. INF. VIAL",
-    "price": "75"
+    "price": "75L.E"
   },
   "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL": {
     "name": "ZOVICLOSUNNY 500 MG / 20 ML I.V. INF. VIAL",
-    "price": "106"
+    "price": "106L.E"
+  },
+  "COVERAM 10/10MG 15 TABS.": {
+    "name": "COVERAM 10/10MG 15 TABS.",
+    "price": "188"
+  },
+  "COVERAM 10/10MG 30 TABS.": {
+    "name": "COVERAM 10/10MG 30 TABS.",
+    "price": "373"
+  },
+  "COVERAM 10/5MG 30 TABS.": {
+    "name": "COVERAM 10/5MG 30 TABS.",
+    "price": "365"
+  },
+  "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM": {
+    "name": "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM",
+    "price": "180"
+  },
+  "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML": {
+    "name": "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML",
+    "price": "85"
   }
 }

@@ -8787,9 +8787,9 @@
   "ANOVCA TOOTH GEL 30 GM": {
     "search_name": "ANOVCA TOOTH GEL 30 GM",
     "name": "ANOVCA TOOTH GEL 30 GM",
-    "price": "59L.E",
+    "price": "69L.E",
     "information": "Tooth gel for oral care",
-    "category": "tooth gel"
+    "category": "oral care"
   },
   "ANOXICAM 20 MG 10 SUPP.": {
     "search_name": "ANOXICAM 20 MG 10 SUPP.",
@@ -35631,10 +35631,10 @@
   },
   "COVERAM 10/10MG 15 TAB.": {
     "search_name": "COVERAM 10/10MG 15 TAB.",
-    "name": "COVERAM 10/10MG 15 TAB.",
-    "price": "188L.E",
-    "information": "indication ^for the treatment of mild to moderate essential hypertension mild to moderate congestive heart failure and to reduce the cardiovascular risk of individuals with hypertension or. post-myocardial infarction and stable coronary disease.^^about amlodipine^calcium channel blocker anti hypertensive anti angina.^^mechanism of action of amlodipine^amlodipine is a second generation dihydropyridine ca channel blocker. it exerts it`s antihypertensive antianginal actions through blocking the influx of ca ions through voltage gated l-type ca channels to the peripheral vascular smooth muscle cells coronary smooth muscle cells and to the myocardial cells. thus causes dilatation of vascular endothelium decrease peripheral resistance & reduce myocardial oxygen demand .it markedly relax arterioles and milder effects on veins. they do not compromise haemodynamics and cerebral and renal perfusion.^^indications :^1.hypertension ^2.prinzmetal`s angina ^3.stable angina",
-    "category": "anti-hypertensive.combined ace with calcium channel blocker"
+    "name": "",
+    "price": "",
+    "information": "",
+    "category": ""
   },
   "COVERAM 10/5MG 15 TABS.": {
     "search_name": "COVERAM 10/5MG 15 TABS.",
@@ -35667,7 +35667,7 @@
   "COVERSYL 10 MG 30 F.C. TABS.": {
     "search_name": "COVERSYL 10 MG 30 F.C. TABS.",
     "name": "COVERSYL 10 MG 30 F.C. TABS.",
-    "price": "143L.E",
+    "price": "128.5L.E",
     "information": "ABOUT PERINDOPRIL A LONG-ACTING DICARBOXYLATE-CONTAINING ACE INHIBITOR, ANTIHYPERTENSIVE. MECHANISM OF ACTION OF PERINDOPRIL IT IS A PRODRUG AND CONVERTED IN TO ACTIVE PERINDOPRILAT; WHICH IS A LONG ACTING ANGIOTENSIN CONVERTING ENZYME INHIBITOR PREVENTS THE CONVERSION OF ANGIOTENSIN-1 TO ANGIOTENSIN-2 AND ABOLISHES THE PRESSOR ACTIONS OF ANGIOTENSIN. IT DECREASES ALDOSTERONE SECRETION, SODIUM AND WATER RETENTION, AND TOTAL PERIPHERAL RESISTANCE, LEADS TO FALL IN BP. THE ARTERIOLES DILATE AND THE COMPLIANCE OF LARGER ARTERIES IS INCREASED. BOTH SYSTOLIC AND DIASTOLIC BP IS LOWERED. THE DRUG DOES NOT COMPROMISE RENAL, CEREBRAL, AND CORONARY BLOOD FLOW. THE DRUG ALSO INCREASES PLASMA KININ LEVELS AND POTENTIATE THE HYPOTENSIVE ACTION OF EXOGENOUSLY ADMINISTERED BRADYKININ. THE DRUG RESTORES THE REDUCED ELASTIC PROPERTIES OF ARTERIES AND HEART IN HYPERTENSIVE INDIVIDUALS. IT IS USED FOR TREATMENT OF SYSTOLIC HEART FAILURE, BECAUSE IT IMPROVES SYMPTOMS, DECREASE MORTALITY",
     "category": "anti-hypertensive.ace"
   },
@@ -109398,7 +109398,7 @@
   "NOVADOVA PRAND 70 ML SPRAY": {
     "search_name": "NOVADOVA PRAND 70 ML SPRAY",
     "name": "NOVADOVA PRAND 70 ML SPRAY",
-    "price": "88L.E",
+    "price": "108L.E",
     "information": "Spray 2 sprays 3:5 times daily",
     "category": "moisturizing"
   },
@@ -109832,7 +109832,7 @@
   "NOXILORN 8 MG 30 F.C.TAB": {
     "search_name": "NOXILORN 8 MG 30 F.C.TAB",
     "name": "NOXILORN 8 MG 30 F.C.TAB",
-    "price": "27L.E",
+    "price": "72L.E",
     "information": "About Lornoxicam Non-steroidal anti-inflammatory drug (NSAID) of the oxicam class with analgesic (pain relieving), anti-inflammatory and antipyretic (fever reducing) properties. It is available in oral and parenteral formulations. Mechanism of Action of Lornoxicam Like other NSAIDs, lornoxicam inhibits prostaglandin biosynthesis by blocking the enzyme cyclooxygenase. Lornoxicam inhibits both isoforms in the same concentration range, that is, the ratio of COX-1 inhibition to COX-2 inhibition is 1:1. It readily penetrates into the synovial fluid. Interactions for Lornoxicam 1.Vitamin K antagonists like warfarin increases the risk of bleeding. 2.Ciclosporin can lead to reduced kidney function, and to acute renal failure in rare cases. 3.Lornoxicam can also increase the adverse effects of lithium, methotrexate and digoxin and its derivatives. 4.The effect of diuretics, ACE inhibitors and angiotensin II receptor antagonists can be reduced, but this is only relevant in patient",
     "category": "nsaid.oxicam"
   },
@@ -111820,7 +111820,7 @@
   "OLIZONE BALM 30 ML": {
     "search_name": "OLIZONE BALM 30 ML",
     "name": "OLIZONE BALM 30 ML",
-    "price": "80L.E",
+    "price": "90L.E",
     "information": "Indications^Accelerates healing for all degrees of Burns & Wounds^^Composition^Organic bees wax Calendula oil Aloe Vera Sesame oil Olive oil Tea tree oil",
     "category": "skin care.healing"
   },
@@ -112261,7 +112261,7 @@
   "OMEGA JO 30 CAPS": {
     "search_name": "OMEGA JO 30 CAPS",
     "name": "OMEGA JO 30 CAPS",
-    "price": "290L.E",
+    "price": "295L.E",
     "information": ".Soft Gelatin Capsules",
     "category": "multivitamin"
   },
@@ -112961,14 +112961,14 @@
   "OMTHYMOSE 120 ML SYRUP": {
     "search_name": "OMTHYMOSE 120 ML SYRUP",
     "name": "OMTHYMOSE 120 ML SYRUP",
-    "price": "120L.E",
+    "price": "165L.E",
     "information": "Helps support: Normal brain functions^Normal vision^Protection of cells from oxidative stress",
     "category": "omega 3 syrup"
   },
   "ON TARGET CREAM 50 GM": {
     "search_name": "ON TARGET CREAM 50 GM",
     "name": "ON TARGET CREAM 50 GM",
-    "price": "150L.E",
+    "price": "175L.E",
     "information": "Skin exfoliating & whitening cream",
     "category": "whitening topical"
   },
@@ -114466,7 +114466,7 @@
   "OREX ORAL SPRAY 60 ML": {
     "search_name": "OREX ORAL SPRAY 60 ML",
     "name": "OREX ORAL SPRAY 60 ML",
-    "price": "79.5L.E",
+    "price": "85L.E",
     "information": "Safe formula for releving of buccal cavity pain inflammation and congestion",
     "category": "oral care"
   },
@@ -114536,7 +114536,7 @@
   "ORGALIGHT CREAM 50 GM": {
     "search_name": "ORGALIGHT CREAM 50 GM",
     "name": "ORGALIGHT CREAM 50 GM",
-    "price": "60L.E",
+    "price": "135L.E",
     "information": "Whitening cream",
     "category": "whitening topicals"
   },
@@ -114550,7 +114550,7 @@
   "ORGALIGHT PLUS CREAM 50 GM": {
     "search_name": "ORGALIGHT PLUS CREAM 50 GM",
     "name": "ORGALIGHT PLUS CREAM 50 GM",
-    "price": "90L.E",
+    "price": "180L.E",
     "information": "Whitening cream + EMO MOND skin conditioner",
     "category": "skin care.whitening"
   },
@@ -115964,7 +115964,7 @@
   "OTRIBABY NASAL ASPIRATOR": {
     "search_name": "OTRIBABY NASAL ASPIRATOR",
     "name": "OTRIBABY NASAL ASPIRATOR",
-    "price": "125L.E",
+    "price": "320L.E",
     "information": "To help clear your babys nose by gently removing bothering nasal secretions.",
     "category": "nasal decongestant"
   },
@@ -154107,14 +154107,14 @@
   "TEARS GUARD 0.3% EYE DROPS 15 ML": {
     "search_name": "TEARS GUARD 0.3% EYE DROPS 15 ML",
     "name": "TEARS GUARD 0.3% EYE DROPS 15 ML",
-    "price": "39L.E",
+    "price": "45L.E",
     "information": "Mechanism of action^ Hydroxypropyl cellulose is a derivative of cellulose that is soluble in both water and organic solvents. It is particularly good at trapping water and producing a film that serves as a barrier to water loss. Hydroxypropyl cellulose possesses good surface activity but does not gel as it forms open helical coils. In general Hydroxypropyl cellulose is a water-soluble thickener emulsifier and film-former often used in tablet coating.^^Indication ^Used to relieve dryness and irritation caused by reduced tear flow that occurs in certain eye diseases (keratoconjunctivitis sicca) recurrent corneal erosions decreased corneal sensitivity exposure and neuroparalytic keratitis and as a lubricant for artificial eyes.",
     "category": "eye lubricant"
   },
   "TEARS GUARD 0.3% EYE DROPS 20 X 0.4 ML SDU": {
     "search_name": "TEARS GUARD 0.3% EYE DROPS 20 X 0.4 ML SDU",
     "name": "TEARS GUARD 0.3% EYE DROPS 20 X 0.4 ML SDU",
-    "price": "30L.E",
+    "price": "35L.E",
     "information": "Mechanism of action Hydroxypropyl cellulose is a derivative of cellulose that is soluble in both water and organic solvents. It is particularly good at trapping water and producing a film that serves as a barrier to water loss. Hydroxypropyl cellulose possesses good surface activity but does not gel as it forms open helical coils. In general Hydroxypropyl cellulose is a water-soluble thickener, emulsifier and film-former often used in tablet coating. Indication Used to relieve dryness and irritation caused by reduced tear flow that occurs in certain eye diseases (keratoconjunctivitis sicca), recurrent corneal erosions, decreased corneal sensitivity, exposure and neuroparalytic keratitis, and as a lubricant for artificial eyes.",
     "category": "eye lubricant"
   },
@@ -157047,7 +157047,7 @@
   "TOLANA CARNITINE 1500 MG 20 TABS": {
     "search_name": "TOLANA CARNITINE 1500 MG 20 TABS",
     "name": "TOLANA CARNITINE 1500 MG 20 TABS",
-    "price": "280L.E",
+    "price": "300L.E",
     "information": "A carton box contains 2 film coated strips each strip contains 10 tablets.^^Tolana Carnitine is a Dietary supplement rich in L-Carnitine with a percentage exceeding 1500 mg to support activity increase fat burning and convert stored body fat into energy. Produced by DAWAA COMPANY FOR PHARMACEUTICAL INDUSTRIES .",
     "category": "dietary supplement"
   },
@@ -178484,5 +178484,40 @@
     "price": "106L.E",
     "information": "(Indications) : ^This medication is an antiviral agent prescribed for herpes simplex genital herpes herpes zoster and chickenpox. It slows down the growth and spread of the herpes virus. Acyclovir is also sometimes used to treat eczema herpeticum herpes infections of the skin eyes nose and mouth in patients with human immunodeficiency virus (HIV) . ^^ (Dosage) : ^Acute Treatment of Herpes Zoster: 800 mg every 4 hours orally 5 times daily for 7 to 10 days. ^Genital Herpes: Treatment of Initial Genital Herpes: 200 mg every 4 hours 5 times daily for 10 days. ^Chronic Suppressive Therapy for Recurrent Disease: 400 mg 2 times daily for up to 12 months followed by re-evaluation. ^Treatment of Chickenpox: Children (2 years of age and older): 20 mg/kg per dose orally 4 times daily (80 mg/kg/day) for 5 days. ^Adults and Children over 40 kg: 800 mg 4 times daily for 5 days.",
     "category": "anti-viral.nucleoside"
+  },
+  "COVERAM 10/10MG 15 TABS.": {
+    "search_name": "COVERAM 10/10MG 15 TABS.",
+    "name": "COVERAM 10/10MG 15 TABS.",
+    "price": "188L.E",
+    "information": "indication ^for the treatment of mild to moderate essential hypertension mild to moderate congestive heart failure and to reduce the cardiovascular risk of individuals with hypertension or. post-myocardial infarction and stable coronary disease.^^about amlodipine^calcium channel blocker anti hypertensive anti angina.^^mechanism of action of amlodipine^amlodipine is a second generation dihydropyridine ca channel blocker. it exerts it`s antihypertensive antianginal actions through blocking the influx of ca ions through voltage gated l-type ca channels to the peripheral vascular smooth muscle cells coronary smooth muscle cells and to the myocardial cells. thus causes dilatation of vascular endothelium decrease peripheral resistance & reduce myocardial oxygen demand .it markedly relax arterioles and milder effects on veins. they do not compromise haemodynamics and cerebral and renal perfusion.^^indications :^1.hypertension ^2.prinzmetal`s angina ^3.stable angina",
+    "category": "anti-hypertensive.combined ace with calcium channel blocker"
+  },
+  "COVERAM 10/10MG 30 TABS.": {
+    "search_name": "COVERAM 10/10MG 30 TABS.",
+    "name": "COVERAM 10/10MG 30 TABS.",
+    "price": "373L.E",
+    "information": "indication ^for the treatment of mild to moderate essential hypertension mild to moderate congestive heart failure and to reduce the cardiovascular risk of individuals with hypertension or. post-myocardial infarction and stable coronary disease.^^about amlodipine^calcium channel blocker anti hypertensive anti angina.^^mechanism of action of amlodipine^amlodipine is a second generation dihydropyridine ca channel blocker. it exerts it`s antihypertensive antianginal actions through blocking the influx of ca ions through voltage gated l-type ca channels to the peripheral vascular smooth muscle cells coronary smooth muscle cells and to the myocardial cells. thus causes dilatation of vascular endothelium decrease peripheral resistance & reduce myocardial oxygen demand .it markedly relax arterioles and milder effects on veins. they do not compromise haemodynamics and cerebral and renal perfusion.^^indications :^1.hypertension ^2.prinzmetal`s angina ^3.stable angina",
+    "category": "anti-hypertensive.combined ace with calcium channel blocker"
+  },
+  "COVERAM 10/5MG 30 TABS.": {
+    "search_name": "COVERAM 10/5MG 30 TABS.",
+    "name": "COVERAM 10/5MG 30 TABS.",
+    "price": "365L.E",
+    "information": "indication ^for the treatment of mild to moderate essential hypertension mild to moderate congestive heart failure and to reduce the cardiovascular risk of individuals with hypertension or. post-myocardial infarction and stable coronary disease.^^about amlodipine^calcium channel blocker anti hypertensive anti angina.^^mechanism of action of amlodipine^amlodipine is a second generation dihydropyridine ca channel blocker. it exerts it`s antihypertensive antianginal actions through blocking the influx of ca ions through voltage gated l-type ca channels to the peripheral vascular smooth muscle cells coronary smooth muscle cells and to the myocardial cells. thus causes dilatation of vascular endothelium decrease peripheral resistance & reduce myocardial oxygen demand .it markedly relax arterioles and milder effects on veins. they do not compromise haemodynamics and cerebral and renal perfusion.^^indications :^1.hypertension ^2.prinzmetal`s angina ^3.stable angina",
+    "category": "anti-hypertensive.combined ace with calcium channel blocker"
+  },
+  "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM": {
+    "search_name": "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM",
+    "name": "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM",
+    "price": "180L.E",
+    "information": "Techno B-Complex is a vitamin B supplement in convenient oral dissolvable film form, combining Benfotiamine, Vitamin B6, Folate and Methylcobalamin (Vitamin B12). It helps support normal nervous system function and energy metabolism. Key benefits Supports nervous system health Contributes to normal energy metabolism Active B12 as methylcobalamin Dissolves on the tongue, no water needed",
+    "category": "vitamin b complex"
+  },
+  "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML": {
+    "search_name": "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML",
+    "name": "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML",
+    "price": "85L.E",
+    "information": "Toty Lase – Anti_Inflammatory and Anti_Edemateous With Alpha Amylase, Toty Lase gently reduces pain, Edema and inflammation—quick, safe, and effective. Suitable for all ages. Ingredients: Alpha Amylase (3000 U.CEIP /15ml). Indications: 1-Upper Respiratory Tract Infection. 2-Complications Of Bone Fractures And Rheumatic Arthritis. 3-Post- Operative. 4-Infections Of The Mouth, Teeth, And Gums. Dose : Less Than 6 Years: 5ml (3 Times Daily) 6 Y -12 Y : 10ml (3 Times Daily) Adult :15ml (3times Daily)",
+    "category": "anti-inflammatory and anti-edemateous"
   }
 }

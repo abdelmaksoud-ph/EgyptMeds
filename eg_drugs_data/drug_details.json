@@ -43661,7 +43661,7 @@
   "DISPERCAM 20 MG 5 SUPP.": {
     "search_name": "DISPERCAM 20 MG 5 SUPP.",
     "name": "DISPERCAM 20 MG 5 SUPP.",
-    "price": "7L.E",
+    "price": "12L.E",
     "information": "About Piroxicam^NSAID Oxicam derivative Analgesic antiinflammatory.^Mechanism of Action of Piroxicam^Drug inhibits the biosynthesis and release of prostaglandins by inhibiting cyclooxygenase enzyme in a reversible manner. In this way it reduces the PG (Prostaglandin) concentration in the synovial fluid. It also reduces platelet aggregation (prolong bleeding time) production of IgM rheumatoid factor chemotaxis of leukocytes and ratio of T-helper to T- suppressor lymphocytes.^Indications for Piroxicam^1. Rheumatoid arthritis ^2. Osteoarthritis ^3. Ankylosing spondylitis ^4. Acute musculo-skeletal disorders ^5. Acute gout ^6. Post-operative & post-traumatic pain ^7. Primary dysmenorrhea ^Interactions for Piroxicam^Anticoagulants: May prolong prothrombin time. ^Beta-Blockers: Antihypertensive effect may be impaired. ^Cyclosporine: Nephrotoxicity of both agents may be increased. ^Lithium: Serum lithium levels may be increased. ^Hydantoins: Serum hydantoin levels increase",
     "category": "nsaid.oxicam"
   },
@@ -81482,7 +81482,7 @@
   "KD INTRA-ARTICULAR GEL 2.5% 3ML PREFILLED SYRINGE": {
     "search_name": "KD INTRA-ARTICULAR GEL 2.5% 3ML PREFILLED SYRINGE",
     "name": "KD INTRA-ARTICULAR GEL 2.5% 3ML PREFILLED SYRINGE",
-    "price": "6500L.E",
+    "price": "7000L.E",
     "information": "High molecular weight with high viscosupplmentation manufactured by modified release technology hyaluronic acid",
     "category": "analgesic anti inflammatory and joint lubricant"
   },
@@ -117063,7 +117063,7 @@
   "PALM TON 350 MG 20 TABS": {
     "search_name": "PALM TON 350 MG 20 TABS",
     "name": "PALM TON 350 MG 20 TABS",
-    "price": "200L.E",
+    "price": "220L.E",
     "information": "Support General Health Support Nervous system health Support Joint Health",
     "category": "general analgesic"
   },
@@ -176612,7 +176612,7 @@
   "OZENOBIOTIC 1% CREAM 30 GM": {
     "search_name": "OZENOBIOTIC 1% CREAM 30 GM",
     "name": "OZENOBIOTIC 1% CREAM 30 GM",
-    "price": "111L.E",
+    "price": "150L.E",
     "information": "Ozenobiotic is indicated for the short-term treatment of non-bullous impetigo in adults, adolescents, children, and infants (6 months of age and older) A thin layer of cream should be applied to the affected area twice daily for 5 days. If desired, the treated area may be covered with a sterile bandage or gauze. Patients who show no clinical response after 3 days of treatment should be re-evaluated, and alternative treatment should be considered.",
     "category": "impetigo"
   },
@@ -178519,5 +178519,26 @@
     "price": "85L.E",
     "information": "Toty Lase – Anti_Inflammatory and Anti_Edemateous With Alpha Amylase, Toty Lase gently reduces pain, Edema and inflammation—quick, safe, and effective. Suitable for all ages. Ingredients: Alpha Amylase (3000 U.CEIP /15ml). Indications: 1-Upper Respiratory Tract Infection. 2-Complications Of Bone Fractures And Rheumatic Arthritis. 3-Post- Operative. 4-Infections Of The Mouth, Teeth, And Gums. Dose : Less Than 6 Years: 5ml (3 Times Daily) 6 Y -12 Y : 10ml (3 Times Daily) Adult :15ml (3times Daily)",
     "category": "anti-inflammatory and anti-edemateous"
+  },
+  "BONVITRON-K 30 TABS.": {
+    "search_name": "BONVITRON-K 30 TABS.",
+    "name": "BONVITRON-K 30 TABS.",
+    "price": "200L.E",
+    "information": "",
+    "category": ""
+  },
+  "HALOFOLATE 30 TABS": {
+    "search_name": "HALOFOLATE 30 TABS",
+    "name": "HALOFOLATE 30 TABS",
+    "price": "150L.E",
+    "information": "CAPS. 150L.E *L-methylfolate ... 800 mcg^*Methylcobalamin ... 1000 mcg^^Pharmacology^Methylfolate or. L-methylfolate is the active form of folate in the body which can be transported into peripheral tissues and across the blood-brain barrier. Folate is necessary for formation of numerous coenzymes in many metabolic systems particularly for purine pyrimidine and nucleoprotein synthesis and maintenance in erythropoiesis stimulates WBC and platelet production in folate deficiency anemia.^^Indications^Medical food for the nutritional requirements of patients with suboptimal l-methylfolate and who have major depressive disorder or. schizophrenia.",
+    "category": "folic acid derivative+vit. b12 as multivitamin"
+  },
+  "REUTRI CELL ORAL DROPS 8 ML": {
+    "search_name": "REUTRI CELL ORAL DROPS 8 ML",
+    "name": "REUTRI CELL ORAL DROPS 8 ML",
+    "price": "180L.E",
+    "information": "",
+    "category": ""
   }
 }

@@ -24893,7 +24893,7 @@
   },
   "DISPERCAM 20 MG 5 SUPP.": {
     "name": "DISPERCAM 20 MG 5 SUPP.",
-    "price": "7L.E"
+    "price": "12L.E"
   },
   "DISPERCAM 20 MG/ML 6 AMP.": {
     "name": "DISPERCAM 20 MG/ML 6 AMP.",
@@ -46549,7 +46549,7 @@
   },
   "KD INTRA-ARTICULAR GEL 2.5% 3ML PREFILLED SYRINGE": {
     "name": "KD INTRA-ARTICULAR GEL 2.5% 3ML PREFILLED SYRINGE",
-    "price": "6500L.E"
+    "price": "7000L.E"
   },
   "KD INTRA-ARTICULAR GEL 2.5% 4.8 ML ULTRA ONE": {
     "name": "KD INTRA-ARTICULAR GEL 2.5% 4.8 ML ULTRA ONE",
@@ -66881,7 +66881,7 @@
   },
   "PALM TON 350 MG 20 TABS": {
     "name": "PALM TON 350 MG 20 TABS",
-    "price": "200L.E"
+    "price": "220L.E"
   },
   "PALMEFER 15 ORAL SACHETS": {
     "name": "PALMEFER 15 ORAL SACHETS",
@@ -100921,7 +100921,7 @@
   },
   "OZENOBIOTIC 1% CREAM 30 GM": {
     "name": "OZENOBIOTIC 1% CREAM 30 GM",
-    "price": "111L.E"
+    "price": "150L.E"
   },
   "REKTALONG 30/50MG 2 F.C. TABS.": {
     "name": "REKTALONG 30/50MG 2 F.C. TABS.",
@@ -101993,22 +101993,34 @@
   },
   "COVERAM 10/10MG 15 TABS.": {
     "name": "COVERAM 10/10MG 15 TABS.",
-    "price": "188"
+    "price": "188L.E"
   },
   "COVERAM 10/10MG 30 TABS.": {
     "name": "COVERAM 10/10MG 30 TABS.",
-    "price": "373"
+    "price": "373L.E"
   },
   "COVERAM 10/5MG 30 TABS.": {
     "name": "COVERAM 10/5MG 30 TABS.",
-    "price": "365"
+    "price": "365L.E"
   },
   "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM": {
     "name": "TECHNO B-COMPLEX 30 ORAL DISSOLVABLE FILM",
-    "price": "180"
+    "price": "180L.E"
   },
   "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML": {
     "name": "TOTY LASE 200 U.CEIP/ML SYRUP 100 ML",
-    "price": "85"
+    "price": "85L.E"
+  },
+  "BONVITRON-K 30 TABS.": {
+    "name": "BONVITRON-K 30 TABS.",
+    "price": "200"
+  },
+  "HALOFOLATE 30 TABS": {
+    "name": "HALOFOLATE 30 TABS",
+    "price": "150"
+  },
+  "REUTRI CELL ORAL DROPS 8 ML": {
+    "name": "REUTRI CELL ORAL DROPS 8 ML",
+    "price": "180"
   }
 }

@@ -1573,7 +1573,7 @@
   },
   "AGAR ORAL DROP": {
     "name": "AGAR ORAL DROP",
-    "price": "150L.E"
+    "price": "160L.E"
   },
   "AGAR-LA PORTE ORAL DROPS 15 ML": {
     "name": "AGAR-LA PORTE ORAL DROPS 15 ML",
@@ -12377,7 +12377,7 @@
   },
   "BROLEAVES SYRUP 120 ML": {
     "name": "BROLEAVES SYRUP 120 ML",
-    "price": "55L.E"
+    "price": "80L.E"
   },
   "BROLENE 0.1% EYE DROPS 10 ML (ILLEGAL IMPORT)": {
     "name": "BROLENE 0.1% EYE DROPS 10 ML (ILLEGAL IMPORT)",
@@ -19261,7 +19261,7 @@
   },
   "COMFASE 30 CAPSULES": {
     "name": "COMFASE 30 CAPSULES",
-    "price": "195L.E"
+    "price": ""
   },
   "COMFOREX MASSAGE CREAM 50 GM": {
     "name": "COMFOREX MASSAGE CREAM 50 GM",
@@ -21405,7 +21405,7 @@
   },
   "DALDROP 200 I.U./DROP ORAL DROPS 30 ML": {
     "name": "DALDROP 200 I.U./DROP ORAL DROPS 30 ML",
-    "price": "70L.E"
+    "price": "80L.E"
   },
   "DALE DAL 4000 IU 30 CAP": {
     "name": "DALE DAL 4000 IU 30 CAP",
@@ -35441,7 +35441,7 @@
   },
   "FUTARHOMAL 200 MG 20 F.C.TABS.": {
     "name": "FUTARHOMAL 200 MG 20 F.C.TABS.",
-    "price": "40L.E"
+    "price": "82L.E"
   },
   "FUTASOLE 2% CREAM 15 GM": {
     "name": "FUTASOLE 2% CREAM 15 GM",
@@ -45821,7 +45821,7 @@
   },
   "JO-CYSTIEN 120 ML SYRUP": {
     "name": "JO-CYSTIEN 120 ML SYRUP",
-    "price": "60L.E"
+    "price": "75L.E"
   },
   "JO-EASE 60 GM MASSAGE GEL": {
     "name": "JO-EASE 60 GM MASSAGE GEL",
@@ -62805,7 +62805,7 @@
   },
   "NUBIT 30 BILAYER TABS.": {
     "name": "NUBIT 30 BILAYER TABS.",
-    "price": "1400L.E"
+    "price": "1700L.E"
   },
   "NUCLEO CMP FORTE 3 LYOPH. AMPS.": {
     "name": "NUCLEO CMP FORTE 3 LYOPH. AMPS.",
@@ -73517,7 +73517,7 @@
   },
   "RAME-ZITHRO 500 MG 6 F.C.TABS.": {
     "name": "RAME-ZITHRO 500 MG 6 F.C.TABS.",
-    "price": "88L.E"
+    "price": "108L.E"
   },
   "RAME-ZITHRO 500MG PD. FOR I.V. INF. (HOSPITALS ONLY)": {
     "name": "RAME-ZITHRO 500MG PD. FOR I.V. INF. (HOSPITALS ONLY)",
@@ -82249,7 +82249,7 @@
   },
   "SINUPRET SYRUP 100 ML": {
     "name": "SINUPRET SYRUP 100 ML",
-    "price": "160L.E"
+    "price": "200L.E"
   },
   "SINUTAB 8 TAB.": {
     "name": "SINUTAB 8 TAB.",
@@ -96157,7 +96157,7 @@
   },
   "VISCERALGINE 5MG/2ML I.M./I.V. 6 AMPS.": {
     "name": "VISCERALGINE 5MG/2ML I.M./I.V. 6 AMPS.",
-    "price": "90L.E"
+    "price": "102L.E"
   },
   "VISCOAT 40/30 MG/ML INTRAOCULAR PREF.SYRINGE(CANCELLED)": {
     "name": "VISCOAT 40/30 MG/ML INTRAOCULAR PREF.SYRINGE(CANCELLED)",
@@ -100977,7 +100977,7 @@
   },
   "VITAMIN ELIA D3 & K2 30 FILM COATED TABS": {
     "name": "VITAMIN ELIA D3 & K2 30 FILM COATED TABS",
-    "price": "270L.E"
+    "price": "285L.E"
   },
   "VONATERP 30ML EAR SPRAY": {
     "name": "VONATERP 30ML EAR SPRAY",
@@ -102013,14 +102013,54 @@
   },
   "BONVITRON-K 30 TABS.": {
     "name": "BONVITRON-K 30 TABS.",
-    "price": "200"
+    "price": "200L.E"
   },
   "HALOFOLATE 30 TABS": {
     "name": "HALOFOLATE 30 TABS",
-    "price": "150"
+    "price": "150L.E"
   },
   "REUTRI CELL ORAL DROPS 8 ML": {
     "name": "REUTRI CELL ORAL DROPS 8 ML",
-    "price": "180"
+    "price": "180L.E"
+  },
+  "ALPHARIVIA 600 - 30 TABS.": {
+    "name": "ALPHARIVIA 600 - 30 TABS.",
+    "price": "330"
+  },
+  "CARBOCANDS PLUS 30 CAPS": {
+    "name": "CARBOCANDS PLUS 30 CAPS",
+    "price": "186"
+  },
+  "CITISIGHT 250MG/ML SYRUP 30 ML": {
+    "name": "CITISIGHT 250MG/ML SYRUP 30 ML",
+    "price": "220"
+  },
+  "COMFASE 30 CAPS.": {
+    "name": "COMFASE 30 CAPS.",
+    "price": "230"
+  },
+  "IVY QUILL SYRUP 120 ML": {
+    "name": "IVY QUILL SYRUP 120 ML",
+    "price": "85"
+  },
+  "PALMENTY 400 MG 30 H.G. CAPS.": {
+    "name": "PALMENTY 400 MG 30 H.G. CAPS.",
+    "price": "150"
+  },
+  "PALMENTY 600 MG 30 H.G. CAPS.": {
+    "name": "PALMENTY 600 MG 30 H.G. CAPS.",
+    "price": "210"
+  },
+  "SAHEL MOUJ 75ML NASAL SPRAY": {
+    "name": "SAHEL MOUJ 75ML NASAL SPRAY",
+    "price": "120"
+  },
+  "VONAFUT 20 MG 30 F.C.TABS.": {
+    "name": "VONAFUT 20 MG 30 F.C.TABS.",
+    "price": "207"
+  },
+  "WIND-WIPE 260MG 20 TABS": {
+    "name": "WIND-WIPE 260MG 20 TABS",
+    "price": "110"
   }
 }
